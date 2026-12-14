@@ -1,174 +1,1008 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy - LockWatcher Intruder Selfie</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #fff8f0;
-      --card: #ffffff;
-      --ink: #35231a;
-      --muted: #7b6859;
-      --accent: #e8752e;
-      --soft: #ffe2cc;
-      --line: #f0dbcb;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: linear-gradient(180deg, #fff8f0 0%, #ffefe1 100%);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-    }
-    main {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 48px 22px 72px;
-    }
-    .eyebrow {
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1.6px;
-      text-transform: uppercase;
-    }
-    h1 {
-      font-size: clamp(30px, 5vw, 46px);
-      line-height: 1.15;
-      margin: 10px 0 8px;
-    }
-    .updated { color: var(--muted); font-size: 14px; margin-bottom: 30px; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 24px;
-      margin: 16px 0;
-      box-shadow: 0 6px 20px rgba(94, 55, 28, 0.06);
-    }
-    h2 { font-size: 20px; margin: 0 0 8px; }
-    p { margin: 8px 0; }
-    ul { margin: 10px 0 10px 22px; padding: 0; }
-    li { margin: 6px 0; }
-    a { color: #a94617; }
-    .notice {
-      background: var(--soft);
-      border-color: #ffcda8;
-    }
-    .small { color: var(--muted); font-size: 14px; }
-    footer {
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-      margin-top: 32px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - LockWatcher Intruder Selfie</title>
+<meta name="description" content="Privacy Policy for LockWatcher - Intruder Selfie.">
+<style>
+  :root { color-scheme: light; --bg:#fff8f0; --card:#fff; --ink:#35231a; --muted:#7b6859; --accent:#e8752e; --soft:#ffe2cc; --line:#f0dbcb; }
+  * { box-sizing:border-box; }
+  html, body { max-width:100%; overflow-x:hidden; }
+  body { margin:0; background:linear-gradient(180deg,#fff8f0 0%,#ffefe1 100%); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; }
+  .shell { width:100%; max-width:920px; margin:0 auto; padding:26px 20px 72px; overflow-x:hidden; }
+  .brand { color:var(--accent); font-size:12px; font-weight:800; letter-spacing:1.6px; text-transform:uppercase; }
+  .tabs { direction:ltr; width:100%; max-width:100%; min-width:0; position:sticky; top:0; z-index:20; display:flex; gap:8px; overflow-x:auto; padding:12px 0; margin:12px 0 6px; background:rgba(255,248,240,.96); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); scrollbar-width:thin; }
+  .tab { flex:0 0 auto; border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:999px; padding:8px 13px; font:inherit; font-size:14px; cursor:pointer; white-space:nowrap; }
+  .tab[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:#fff; font-weight:700; }
+  .tab:focus-visible { outline:3px solid #ffb27f; outline-offset:2px; }
+  .policy[hidden] { display:none !important; }
+  .policy[dir="rtl"] { text-align:right; }
+  .policy[dir="rtl"] ul { margin:10px 22px 10px 0; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; margin:10px 0 8px; }
+  .updated { color:var(--muted); font-size:14px; margin-bottom:24px; }
+  .card { min-width:0; max-width:100%; overflow-wrap:anywhere; background:var(--card); border:1px solid var(--line); border-radius:22px; padding:24px; margin:16px 0; box-shadow:0 6px 20px rgba(94,55,28,.06); }
+  h2 { font-size:20px; margin:0 0 8px; }
+  p, li, h1, h2, .updated { overflow-wrap:anywhere; word-break:break-word; }
+  p { margin:8px 0; } ul { margin:10px 0 10px 22px; padding:0; } li { margin:6px 0; }
+  a { color:#a94617; } code { background:#fff1e6; padding:2px 5px; border-radius:5px; overflow-wrap:anywhere; }
+  footer { color:var(--muted); font-size:13px; text-align:center; margin-top:32px; }
+  .note { font-size:13px; color:var(--muted); margin:8px 0 14px; }
+  @media (max-width:560px) { .shell { padding:18px 14px 56px; } .card { padding:18px; } .tabs { flex-wrap:wrap; overflow-x:visible; margin-left:-14px; margin-right:-14px; padding-left:14px; padding-right:14px; } .tab { white-space:normal; } }
+</style>
 </head>
 <body>
-<main>
-  <div class="eyebrow">LockWatcher</div>
-  <h1>Privacy Policy</h1>
-  <div class="updated">For <strong>LockWatcher - Intruder Selfie</strong> (package <code>com.intruderselfie.app</code>) · Effective 9 December 2026</div>
-
-  <div class="card">
-    <h2>1. Who we are</h2>
-    <p>LockWatcher - Intruder Selfie is an Android security app that can capture evidence after repeated failed unlock attempts and send an alert email to the signed-in user.</p>
-    <p>Privacy contact: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+<div class="shell">
+  <div class="brand">LockWatcher</div>
+  <div class="tabs" role="tablist" aria-label="Policy language">
+    <button class="tab" role="tab" data-lang="en" aria-controls="policy-en" aria-selected="true" lang="en">English</button>
+<button class="tab" role="tab" data-lang="bn" aria-controls="policy-bn" aria-selected="false" lang="bn">বাংলা</button>
+<button class="tab" role="tab" data-lang="ms" aria-controls="policy-ms" aria-selected="false" lang="ms">Bahasa Melayu</button>
+<button class="tab" role="tab" data-lang="hi" aria-controls="policy-hi" aria-selected="false" lang="hi">हिन्दी</button>
+<button class="tab" role="tab" data-lang="ar" aria-controls="policy-ar" aria-selected="false" lang="ar">العربية</button>
+<button class="tab" role="tab" data-lang="es" aria-controls="policy-es" aria-selected="false" lang="es">Español</button>
+<button class="tab" role="tab" data-lang="id" aria-controls="policy-id" aria-selected="false" lang="id">Bahasa Indonesia</button>
+<button class="tab" role="tab" data-lang="pt-BR" aria-controls="policy-pt-BR" aria-selected="false" lang="pt-BR">Português (BR)</button>
+<button class="tab" role="tab" data-lang="fil" aria-controls="policy-fil" aria-selected="false" lang="fil">Filipino</button>
+<button class="tab" role="tab" data-lang="ur" aria-controls="policy-ur" aria-selected="false" lang="ur">اردو</button>
+<button class="tab" role="tab" data-lang="vi" aria-controls="policy-vi" aria-selected="false" lang="vi">Tiếng Việt</button>
   </div>
-
-  <div class="card">
-    <h2>2. Information the app handles</h2>
-    <ul>
-      <li><strong>Google account details:</strong> your email address and basic Google profile information used to sign in.</li>
-      <li><strong>Gmail permission:</strong> permission to send email on your behalf. The app uses the <code>gmail.send</code> scope only to send alert emails to your own signed-in email address. It does not read your inbox.</li>
-      <li><strong>Camera photos and videos:</strong> images and short videos captured after failed unlock attempts, according to your plan and settings.</li>
-      <li><strong>Location:</strong> the device's approximate or precise location at the time of an alert, included in the email. You can deny location permission.</li>
-      <li><strong>Device information:</strong> device model, manufacturer, Android version, timestamps and app settings included in alert emails.</li>
-      <li><strong>App settings and PIN:</strong> preferences such as alert threshold and theme. A PIN is stored only as a salted PBKDF2 hash on the device.</li>
-      <li><strong>Purchases:</strong> subscription and in-app purchase status processed by Google Play Billing.</li>
-      <li><strong>Ads and diagnostics:</strong> Google AdMob and Google Play services may process device identifiers, approximate location, ad interactions and diagnostic data as described in Google's policies.</li>
-    </ul>
-  </div>
-
-  <div class="card notice">
-    <h2>3. Gmail API limited use</h2>
-    <p>LockWatcher's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-    <p>The Gmail permission is used only to send security alert emails to the signed-in user, with the captured evidence attached. The app does not use Gmail data for advertising, profiling, resale or any unrelated purpose.</p>
-  </div>
-
-  <div class="card">
-    <h2>4. How information is used</h2>
-    <ul>
-      <li>Detect repeated failed unlock attempts.</li>
-      <li>Capture photo, video and location evidence.</li>
-      <li>Store evidence in your device's <strong>Pictures/IntruderLogs</strong> and <strong>Movies/IntruderLogs</strong> albums.</li>
-      <li>Email the alert and evidence to your own Gmail address.</li>
-      <li>Show your evidence in the Evidence Locker and manage app settings.</li>
-      <li>Process subscriptions and show ads to free users.</li>
-    </ul>
-    <p>The app does not upload evidence to a developer-operated server.</p>
-  </div>
-
-  <div class="card">
-    <h2>5. Device administrator permission</h2>
-    <p>Android reports failed unlock attempts to a device administrator. LockWatcher requests device-admin access only to count failed unlock attempts and start the capture flow.</p>
-    <p>The app does not request permission to lock or wipe the device. You can deactivate device admin at any time in Android Settings. If you do, failed-unlock detection stops.</p>
-  </div>
-
-  <div class="card">
-    <h2>6. Sharing</h2>
-    <p>We do not sell your personal information. Information is shared only with service providers needed to operate the app:</p>
-    <ul>
-      <li><strong>Google Gmail API</strong> to send alert emails from your account.</li>
-      <li><strong>Google Play services and AdMob</strong> for ads, diagnostics and related services.</li>
-      <li><strong>Google Play Billing</strong> for purchases and subscription management.</li>
-    </ul>
-    <p>These providers process data under their own privacy policies. Evidence is sent only to the Gmail address of the signed-in user, unless you choose to forward it.</p>
-  </div>
-
-  <div class="card">
-    <h2>7. Storage and retention</h2>
-    <p>Captured evidence is stored on your device until you delete it. Alert emails remain in your Gmail account until you delete them. The developer does not operate a server that stores your evidence.</p>
-    <p>Uninstalling the app does not automatically delete files already saved in your device's photo or video galleries. You can delete them in the app or in your gallery.</p>
-  </div>
-
-  <div class="card">
-    <h2>8. Security</h2>
-    <p>Network requests to Google services use HTTPS. The app does not store your Google password. Access tokens are managed by the OAuth library on your device. No method of transmission or storage is completely secure.</p>
-  </div>
-
-  <div class="card">
-    <h2>9. Your choices and deletion</h2>
-    <ul>
-      <li>Deny camera, location or notification permissions in Android Settings.</li>
-      <li>Deactivate device admin in Android Settings.</li>
-      <li>Sign out of Google in the app.</li>
-      <li>Delete evidence in the app's Evidence Locker or in your device gallery.</li>
-      <li>Delete alert emails from your Gmail account.</li>
-      <li>Contact <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> for privacy questions or deletion help.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h2>10. Children</h2>
-    <p>The app is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information, contact us so we can help remove it.</p>
-  </div>
-
-  <div class="card">
-    <h2>11. Changes</h2>
-    <p>We may update this policy when the app or legal requirements change. The effective date at the top shows the latest version. Material changes will be reflected on this page.</p>
-  </div>
-
-  <div class="card">
-    <h2>12. Contact</h2>
-    <p><strong>LockWatcher - Intruder Selfie</strong><br>
-    Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
-  </div>
-
-  <footer>© 2026 LockWatcher - Intruder Selfie</footer>
-</main>
+  <section class="policy" id="policy-en" data-lang="en" lang="en" dir="ltr">
+<h1>Privacy Policy</h1>
+<div class="updated">For <strong>LockWatcher - Intruder Selfie</strong> (package <code>com.intruderselfie.app</code>) · Effective 14 December 2026</div>
+<div class="card"><h2>1. Who we are</h2>
+<p>LockWatcher - Intruder Selfie is an Android security app that can capture evidence after repeated failed unlock attempts and send an alert email to the signed-in user.</p>
+<p>Privacy contact: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2. Information the app handles</h2>
+<ul>
+<li>Google account details: your email address and basic profile information used to sign in.</li>
+<li>Gmail permission: permission to send email on your behalf. The app uses the gmail.send scope only to send alert emails to your own signed-in email address. It does not read your inbox.</li>
+<li>Camera photos and videos: images and short videos captured after failed unlock attempts, according to your plan and settings.</li>
+<li>Location: the device's approximate or precise location at the time of an alert, included in the email. You can deny location permission.</li>
+<li>Device information: device model, manufacturer, Android version, timestamps and app settings included in alert emails.</li>
+<li>App settings and PIN: preferences such as alert threshold and theme. A PIN is stored only as a salted PBKDF2 hash on the device.</li>
+<li>Delivery metadata: if an alert email or Drive upload fails, the app keeps the failed delivery details and evidence references locally so you can retry.</li>
+<li>Purchases: subscription and in-app purchase status processed by Google Play Billing.</li>
+<li>Ads and diagnostics: Google AdMob and Google Play services may process device identifiers, approximate location, ad interactions and diagnostic data as described in Google's policies.</li>
+</ul>
+</div>
+<div class="card"><h2>3. Gmail API limited use</h2>
+<p>LockWatcher use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>The Gmail permission is used only to send security alert emails to the signed-in user, with the captured evidence attached. The app does not read inbox messages, use Gmail data for advertising, profiling or resale, or transfer Gmail data to anyone else.</p>
+<p>The app periodically verifies whether Gmail access is still valid using OAuth token information. It does not request an additional Gmail scope for this check.</p>
+</div>
+<div class="card"><h2>4. How information is used</h2>
+<ul>
+<li>Detect repeated failed unlock attempts.</li>
+<li>Capture photo, video and location evidence.</li>
+<li>Store evidence encrypted in app-private storage. Evidence does not appear in the public gallery.</li>
+<li>Email the alert and evidence to your own Gmail address.</li>
+<li>Retry a failed email or Drive upload only when you request it.</li>
+<li>Let you view, adjust, share, export or delete evidence in the Evidence Locker.</li>
+<li>Upload original evidence to Google Drive only when Drive backup is enabled on a Pro plan.</li>
+<li>Process subscriptions and show ads to free users.</li>
+</ul>
+</div>
+<div class="card"><h2>5. Device administrator permission</h2>
+<p>Android reports failed unlock attempts to a device administrator. LockWatcher requests device-admin access only to count failed unlock attempts and start the capture flow.</p>
+<p>The app does not request permission to lock or wipe the device. You can deactivate device admin at any time in Android Settings. If you do, failed-unlock detection stops.</p>
+<p>A secure screen lock is required. Android cannot report failed unlock attempts without a PIN, pattern or password.</p>
+</div>
+<div class="card"><h2>6. Sharing</h2>
+<p>We do not sell your personal information. Information is shared only with service providers needed to operate the app:</p>
+<ul>
+<li>Google Gmail API to send alert emails from your account.</li>
+<li>Google Drive only when you enable Drive backup on a Pro plan.</li>
+<li>Google Play services and AdMob for ads, diagnostics and related services.</li>
+<li>Google Play Billing for purchases and subscription management.</li>
+<li>These providers process data under their own privacy policies. Evidence is sent only to the Gmail address of the signed-in user and, if enabled, the signed-in user's Google Drive.</li>
+</ul>
+</div>
+<div class="card"><h2>7. Storage, retention and reboot behavior</h2>
+<p>Captured evidence is encrypted on your device using a key held by Android Keystore and stored in app-private storage. Other apps and the public gallery cannot read it.</p>
+<p>The original evidence remains until you delete it. When you adjust a photo, the app saves a new copy and keeps the original. Share and Save to device create copies outside the app at your request.</p>
+<p>Uninstalling the app deletes its private evidence. Copies you exported, shared or emailed remain where you saved or sent them.</p>
+<p>Alert emails remain in your Gmail account until you delete them. The developer does not operate a server that stores your evidence.</p>
+<p>After a reboot, Android keeps app data locked until the first unlock. LockWatcher posts a notification asking you to unlock once, then protection resumes automatically.</p>
+</div>
+<div class="card"><h2>8. Security</h2>
+<p>Network requests to Google services use HTTPS. The app does not store your Google password. OAuth access and refresh tokens are managed by the OAuth library on your device.</p>
+<p>Evidence is encrypted at rest with AES-GCM and an Android Keystore master key. No method of transmission or storage is completely secure.</p>
+</div>
+<div class="card"><h2>9. Your choices and deletion</h2>
+<ul>
+<li>Deny camera, location, microphone or notification permissions in Android Settings.</li>
+<li>Deactivate device admin in Android Settings.</li>
+<li>Sign out of Google in the app.</li>
+<li>Delete evidence in the app's Evidence Locker.</li>
+<li>Export or share a copy before deleting evidence if you need to keep it.</li>
+<li>Delete alert emails from your Gmail account.</li>
+<li>Contact <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> for privacy questions or deletion help.</li>
+</ul>
+</div>
+<div class="card"><h2>10. Children</h2>
+<p>The app is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided information, contact us so we can help remove it.</p>
+</div>
+<div class="card"><h2>11. Changes</h2>
+<p>We may update this policy when the app or legal requirements change. The effective date at the top shows the latest version. Material changes will be reflected on this page.</p>
+</div>
+<div class="card"><h2>12. Contact</h2>
+<p><strong>LockWatcher - Intruder Selfie</strong><br>Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Intruder Selfie</footer>
+</section><section class="policy" id="policy-bn" data-lang="bn" lang="bn" dir="ltr" hidden>
+<h1>গোপনীয়তা নীতি</h1>
+<div class="updated">এর জন্য <strong>LockWatcher - অনুপ্রবেশকারী সেলফি</strong> (প্যাকেজ <code>com.intruderselfie.app</code>) · কার্যকর 14 ডিসেম্বর 2026</div>
+<div class="card"><h2>1. আমরা কে</h2>
+<p>LockWatcher - Intruder Selfie হল একটি Android নিরাপত্তা অ্যাপ যা বারবার আনলক করার ব্যর্থ প্রচেষ্টার পরে প্রমাণ ক্যাপচার করতে পারে এবং সাইন-ইন করা ব্যবহারকারীকে একটি সতর্কতা ইমেল পাঠাতে পারে।</p>
+<p>গোপনীয়তা যোগাযোগ: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2. অ্যাপটি পরিচালনা করে এমন তথ্য</h2>
+<ul>
+<li>Google অ্যাকাউন্টের বিশদ বিবরণ: সাইন ইন করতে ব্যবহৃত আপনার ইমেল ঠিকানা এবং মৌলিক প্রোফাইল তথ্য।</li>
+<li>জিমেইল অনুমতি: আপনার পক্ষ থেকে ইমেল পাঠানোর অনুমতি। অ্যাপটি শুধুমাত্র আপনার নিজের সাইন-ইন করা ইমেল ঠিকানায় সতর্কতা ইমেল পাঠাতে gmail.send সুযোগ ব্যবহার করে। এটি আপনার ইনবক্স পড়ে না৷</li>
+<li>ক্যামেরার ফটো এবং ভিডিও: আপনার পরিকল্পনা এবং সেটিংস অনুযায়ী আনলক করার ব্যর্থ প্রচেষ্টার পরে ক্যাপচার করা ছবি এবং ছোট ভিডিও।</li>
+<li>অবস্থান: ইমেলে অন্তর্ভুক্ত একটি সতর্কতার সময় ডিভাইসের আনুমানিক বা সুনির্দিষ্ট অবস্থান। আপনি অবস্থানের অনুমতি অস্বীকার করতে পারেন৷</li>
+<li>ডিভাইসের তথ্য: ডিভাইসের মডেল, প্রস্তুতকারক, অ্যান্ড্রয়েড সংস্করণ, টাইমস্ট্যাম্প এবং অ্যাপ্লিকেশান সেটিংস সতর্কতামূলক ইমেলে অন্তর্ভুক্ত।</li>
+<li>অ্যাপ সেটিংস এবং পিন: পছন্দ যেমন সতর্কতা থ্রেশহোল্ড এবং থিম। একটি পিন শুধুমাত্র একটি লবণযুক্ত PBKDF2 হ্যাশ হিসাবে ডিভাইসে সংরক্ষণ করা হয়৷</li>
+<li>ডেলিভারি মেটাডেটা: যদি একটি সতর্কতা ইমেল বা ড্রাইভ আপলোড ব্যর্থ হয়, অ্যাপটি ব্যর্থ ডেলিভারি বিবরণ এবং প্রমাণের রেফারেন্স স্থানীয়ভাবে রাখে যাতে আপনি আবার চেষ্টা করতে পারেন।</li>
+<li>ক্রয়: সাবস্ক্রিপশন এবং অ্যাপ-মধ্যস্থ কেনাকাটার স্থিতি Google Play বিলিং দ্বারা প্রক্রিয়া করা হয়।</li>
+<li>বিজ্ঞাপন এবং ডায়াগনস্টিকস: Google AdMob এবং Google Play পরিষেবাগুলি Google-এর নীতিতে বর্ণিত ডিভাইস শনাক্তকারী, আনুমানিক অবস্থান, বিজ্ঞাপনের ইন্টারঅ্যাকশন এবং ডায়াগনস্টিক ডেটা প্রক্রিয়া করতে পারে৷</li>
+</ul>
+</div>
+<div class="card"><h2>3. Gmail API সীমিত ব্যবহার</h2>
+<p>LockWatcher Google API থেকে প্রাপ্ত তথ্যের ব্যবহার এবং স্থানান্তর সীমিত ব্যবহারের প্রয়োজনীয়তা সহ <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API পরিষেবা ব্যবহারকারী ডেটা নীতি</a> মেনে চলে৷</p>
+<p>জিমেইলের অনুমতি শুধুমাত্র সাইন-ইন করা ব্যবহারকারীকে নিরাপত্তা সতর্কতা ইমেল পাঠাতে ব্যবহার করা হয়, ক্যাপচার করা প্রমাণ সংযুক্ত করা হয়। অ্যাপটি ইনবক্স বার্তা পড়ে না, বিজ্ঞাপন, প্রোফাইলিং বা পুনঃবিক্রয়ের জন্য Gmail ডেটা ব্যবহার করে না বা অন্য কারও কাছে Gmail ডেটা স্থানান্তর করে না৷</p>
+<p>অ্যাপটি পর্যায়ক্রমে যাচাই করে যে Gmail অ্যাক্সেস এখনও OAuth টোকেন তথ্য ব্যবহার করে বৈধ কিনা। এটি এই চেকের জন্য একটি অতিরিক্ত Gmail সুযোগের অনুরোধ করে না৷</p>
+</div>
+<div class="card"><h2>4. কিভাবে তথ্য ব্যবহার করা হয়</h2>
+<ul>
+<li>বারবার আনলক করার ব্যর্থ প্রচেষ্টা সনাক্ত করুন৷</li>
+<li>ছবি, ভিডিও এবং অবস্থানের প্রমাণ ক্যাপচার করুন।</li>
+<li>অ্যাপ-প্রাইভেট স্টোরেজে এনক্রিপ্ট করা প্রমাণ স্টোর করুন। প্রমাণ পাবলিক গ্যালারিতে উপস্থিত হয় না।</li>
+<li>আপনার নিজের Gmail ঠিকানায় সতর্কতা এবং প্রমাণ ইমেল করুন।</li>
+<li>একটি ব্যর্থ ইমেল পুনরায় চেষ্টা করুন বা ড্রাইভ আপলোড শুধুমাত্র যখন আপনি এটির অনুরোধ করেন৷</li>৷
+<li>আপনাকে এভিডেন্স লকারে প্রমাণ দেখতে, সামঞ্জস্য, ভাগ, রপ্তানি বা মুছে ফেলতে দিন।</li>
+<li>প্রো প্ল্যানে ড্রাইভ ব্যাকআপ সক্ষম হলেই Google ড্রাইভে আসল প্রমাণ আপলোড করুন৷</li>
+<li>সাবস্ক্রিপশন প্রক্রিয়া করুন এবং বিনামূল্যে ব্যবহারকারীদের বিজ্ঞাপন দেখান।</li>
+</ul>
+</div>
+<div class="card"><h2>5. ডিভাইস প্রশাসকের অনুমতি</h2>
+<p>অ্যান্ড্রয়েড রিপোর্ট একটি ডিভাইস প্রশাসক আনলক প্রচেষ্টা ব্যর্থ হয়েছে. LockWatcher শুধুমাত্র ব্যর্থ আনলক প্রচেষ্টা গণনা করতে এবং ক্যাপচার ফ্লো শুরু করতে ডিভাইস-প্রশাসক অ্যাক্সেসের অনুরোধ করে।</p>
+<p>অ্যাপটি ডিভাইসটি লক বা মোছার অনুমতির অনুরোধ করে না। আপনি Android সেটিংসে যেকোনও সময় ডিভাইস অ্যাডমিনকে নিষ্ক্রিয় করতে পারেন। যদি আপনি করেন, ব্যর্থ-আনলক সনাক্তকরণ বন্ধ হয়ে যায়।</p>
+<p>একটি সুরক্ষিত স্ক্রিন লক প্রয়োজন৷ অ্যান্ড্রয়েড একটি পিন, প্যাটার্ন বা পাসওয়ার্ড ছাড়া আনলক করার ব্যর্থ প্রচেষ্টার রিপোর্ট করতে পারে না৷</p>
+</div>
+<div class="card"><h2>6. শেয়ারিং</h2>
+<p>আমরা আপনার ব্যক্তিগত তথ্য বিক্রি করি না। অ্যাপটি পরিচালনা করার জন্য প্রয়োজনীয় পরিষেবা প্রদানকারীদের সাথে তথ্য ভাগ করা হয়:</p>
+<ul>
+<li>আপনার অ্যাকাউন্ট থেকে সতর্কতা ইমেল পাঠাতে Google Gmail API।</li>
+<li>Google ড্রাইভ শুধুমাত্র যখন আপনি একটি প্রো প্ল্যানে ড্রাইভ ব্যাকআপ সক্ষম করবেন৷</li>৷
+<li>বিজ্ঞাপন, ডায়াগনস্টিকস এবং সম্পর্কিত পরিষেবাগুলির জন্য Google Play পরিষেবা এবং AdMob৷</li>৷
+<li>ক্রয় এবং সদস্যতা ব্যবস্থাপনার জন্য Google Play বিলিং।</li>
+<li>এই প্রদানকারীরা তাদের নিজস্ব গোপনীয়তা নীতির অধীনে ডেটা প্রক্রিয়া করে। প্রমাণ শুধুমাত্র সাইন-ইন করা ব্যবহারকারীর Gmail ঠিকানায় পাঠানো হয় এবং, যদি সক্রিয় থাকে, তাহলে সাইন-ইন করা ব্যবহারকারীর Google ড্রাইভে৷</li>
+</ul>
+</div>
+<div class="card"><h2>7. স্টোরেজ, ধারণ এবং রিবুট আচরণ</h2>
+<p>ক্যাপচার করা প্রমাণ আপনার ডিভাইসে অ্যান্ড্রয়েড কীস্টোরে রাখা একটি কী ব্যবহার করে এনক্রিপ্ট করা হয়েছে এবং অ্যাপ-প্রাইভেট স্টোরেজে সংরক্ষণ করা হয়েছে। অন্যান্য অ্যাপ এবং পাবলিক গ্যালারি এটি পড়তে পারে না৷</p>৷
+<p>আপনি এটি মুছে ফেলা পর্যন্ত মূল প্রমাণ অবশিষ্ট থাকে। আপনি যখন একটি ফটো সামঞ্জস্য করেন, অ্যাপটি একটি নতুন অনুলিপি সংরক্ষণ করে এবং আসলটি রাখে। শেয়ার করুন এবং ডিভাইসে সেভ করুন আপনার অনুরোধে অ্যাপের বাইরে কপি তৈরি করুন।</p>
+<p>অ্যাপ আনইনস্টল করলে এর ব্যক্তিগত প্রমাণ মুছে যায়। আপনার রপ্তানি করা, শেয়ার করা বা ইমেল করা কপিগুলি যেখানে আপনি সেভ করেছেন বা পাঠিয়েছেন সেখানেই থাকবে৷</p>
+<p>সতর্ক ইমেলগুলি আপনার জিমেইল অ্যাকাউন্টে থাকবে যতক্ষণ না আপনি সেগুলি মুছে ফেলবেন। বিকাশকারী এমন একটি সার্ভার পরিচালনা করে না যা আপনার প্রমাণ সংরক্ষণ করে।</p>
+<p>রিবুট করার পরে, প্রথম আনলক না হওয়া পর্যন্ত Android অ্যাপ ডেটা লক করে রাখে। LockWatcher আপনাকে একবার আনলক করতে বলে একটি বিজ্ঞপ্তি পোস্ট করে, তারপরে সুরক্ষা স্বয়ংক্রিয়ভাবে পুনরায় শুরু হয়৷</p>
+</div>
+<div class="card"><h2>8. নিরাপত্তা</h2>
+<p>Google পরিষেবাগুলিতে নেটওয়ার্ক অনুরোধ HTTPS ব্যবহার করে। অ্যাপটি আপনার Google পাসওয়ার্ড সংরক্ষণ করে না। OAuth অ্যাক্সেস এবং রিফ্রেশ টোকেনগুলি আপনার ডিভাইসে OAuth লাইব্রেরি দ্বারা পরিচালিত হয়।</p>
+<p>AES-GCM এবং একটি অ্যান্ড্রয়েড কীস্টোর মাস্টার কী দিয়ে প্রমাণগুলি এনক্রিপ্ট করা হয়েছে। ট্রান্সমিশন বা স্টোরেজের কোন পদ্ধতি সম্পূর্ণ নিরাপদ নয়।</p>
+</div>
+<div class="card"><h2>9. আপনার পছন্দ এবং মুছে ফেলা</h2>
+<ul>
+<li>অ্যান্ড্রয়েড সেটিংসে ক্যামেরা, অবস্থান, মাইক্রোফোন বা বিজ্ঞপ্তির অনুমতি অস্বীকার করুন৷</li>৷
+<li>অ্যান্ড্রয়েড সেটিংসে ডিভাইস অ্যাডমিন নিষ্ক্রিয় করুন।</li>
+<li>অ্যাপটিতে Google থেকে সাইন আউট করুন।</li>
+<li>অ্যাপের প্রমাণ লকারের প্রমাণ মুছুন।</li>
+<li>প্রমাণ মুছে ফেলার আগে একটি কপি রপ্তানি বা শেয়ার করুন যদি আপনার এটি রাখার প্রয়োজন হয়।</li>
+<li>আপনার Gmail অ্যাকাউন্ট থেকে সতর্কতামূলক ইমেলগুলি মুছুন৷</li>৷
+<li>গোপনীয়তা প্রশ্ন বা মুছে ফেলার সহায়তার জন্য <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> সাথে যোগাযোগ করুন৷</li>
+</ul>
+</div>
+<div class="card"><h2>10. শিশু</h2>
+<p>অ্যাপটি 13 বছরের কম বয়সী শিশুদের জন্য নির্দেশিত নয়। আমরা জেনেশুনে 13 বছরের কম বয়সী শিশুদের কাছ থেকে ব্যক্তিগত তথ্য সংগ্রহ করি না। আপনি যদি বিশ্বাস করেন যে কোনও শিশু তথ্য দিয়েছে, তাহলে আমাদের সাথে যোগাযোগ করুন যাতে আমরা এটি সরাতে সাহায্য করতে পারি।</p>
+</div>
+<div class="card"><h2>11. পরিবর্তনগুলি</h2>
+<p>অ্যাপ বা আইনি প্রয়োজনীয়তা পরিবর্তন হলে আমরা এই নীতি আপডেট করতে পারি। শীর্ষে কার্যকর তারিখটি সর্বশেষ সংস্করণ দেখায়। উপাদান পরিবর্তন এই পৃষ্ঠায় প্রতিফলিত হবে.</p>
+</div>
+<div class="card"><h2>12. যোগাযোগ করুন</h2>
+<p><strong>LockWatcher - অনুপ্রবেশকারী সেলফি</strong><br>ইমেল: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - অনুপ্রবেশকারী সেলফি</footer>
+</section><section class="policy" id="policy-ms" data-lang="ms" lang="ms" dir="ltr" hidden>
+<h1>Dasar Privasi</h1>
+<div class="updated">Untuk <strong>LockWatcher - Selfie Penceroboh</strong> (pakej <code>com.intruderselfie.app</code>) · Berkuat kuasa 14 Disember 2026</div>
+<div class="card"><h2>1. Siapa kita</h2>
+<p>LockWatcher - Intruder Selfie ialah apl keselamatan Android yang boleh menangkap bukti selepas percubaan membuka kunci gagal berulang kali dan menghantar e-mel makluman kepada pengguna yang dilog masuk.</p>
+<p>Hubungan privasi: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2. Maklumat yang dikendalikan oleh apl</h2>
+<ul>
+<li>Butiran akaun Google: alamat e-mel anda dan maklumat profil asas yang digunakan untuk log masuk.</li>
+<li>Kebenaran Gmail: kebenaran untuk menghantar e-mel bagi pihak anda. Apl menggunakan skop gmail.send sahaja untuk menghantar e-mel makluman ke alamat e-mel log masuk anda sendiri. Ia tidak membaca peti masuk anda.</li>
+<li>Foto dan video kamera: imej dan video pendek yang ditangkap selepas percubaan membuka kunci yang gagal, mengikut pelan dan tetapan anda.</li>
+<li>Lokasi: lokasi anggaran atau tepat peranti pada masa makluman, disertakan dalam e-mel. Anda boleh menafikan kebenaran lokasi.</li>
+<li>Maklumat peranti: model peranti, pengilang, versi Android, cap masa dan tetapan apl yang disertakan dalam e-mel makluman.</li>
+<li>Tetapan apl dan PIN: keutamaan seperti ambang amaran dan tema. PIN disimpan hanya sebagai cincang PBKDF2 masin pada peranti.</li>
+<li>Metadata penghantaran: jika e-mel makluman atau muat naik Drive gagal, apl menyimpan butiran penghantaran yang gagal dan rujukan bukti secara setempat supaya anda boleh mencuba semula.</li>
+<li>Pembelian: status langganan dan pembelian dalam apl diproses oleh Pengebilan Google Play.</li>
+<li>Iklan dan diagnostik: Google AdMob dan perkhidmatan Google Play boleh memproses pengecam peranti, lokasi anggaran, interaksi iklan dan data diagnostik seperti yang diterangkan dalam dasar Google.</li>
+</ul>
+</div>
+<div class="card"><h2>3. Penggunaan terhad API Gmail</h2>
+<p>LockWatcher penggunaan dan pemindahan maklumat yang diterima daripada Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Dasar Data Pengguna Perkhidmatan API Google</a>, termasuk keperluan Penggunaan Terhad.</p>
+<p>Kebenaran Gmail digunakan hanya untuk menghantar e-mel makluman keselamatan kepada pengguna yang dilog masuk, dengan bukti yang ditangkap dilampirkan. Apl itu tidak membaca mesej peti masuk, menggunakan data Gmail untuk pengiklanan, pemprofilan atau jualan semula atau memindahkan data Gmail kepada orang lain.</p>
+<p>Apl mengesahkan secara berkala sama ada akses Gmail masih sah menggunakan maklumat token OAuth. Ia tidak meminta skop Gmail tambahan untuk semakan ini.</p>
+</div>
+<div class="card"><h2>4. Cara maklumat digunakan</h2>
+<ul>
+<li>Kesan percubaan membuka kunci yang gagal berulang.</li>
+<li>Tangkap foto, video dan bukti lokasi.</li>
+<li>Simpan bukti yang disulitkan dalam storan peribadi apl. Bukti tidak muncul dalam galeri awam.</li>
+<li>E-mel makluman dan bukti ke alamat Gmail anda sendiri.</li>
+<li>Cuba semula e-mel yang gagal atau muat naik Drive hanya apabila anda memintanya.</li>
+<li>Membenarkan anda melihat, melaraskan, berkongsi, mengeksport atau memadamkan bukti dalam Loker Bukti.</li>
+<li>Muat naik bukti asal ke Google Drive hanya apabila sandaran Drive didayakan pada pelan Pro.</li>
+<li>Proses langganan dan paparkan iklan kepada pengguna percuma.</li>
+</ul>
+</div>
+<div class="card"><h2>5. Kebenaran pentadbir peranti</h2>
+<p>Laporan Android gagal membuka kunci percubaan kepada pentadbir peranti. LockWatcher meminta akses pentadbir peranti sahaja untuk mengira percubaan membuka kunci yang gagal dan memulakan aliran tangkapan.</p>
+<p>Apl tidak meminta kebenaran untuk mengunci atau mengelap peranti. Anda boleh menyahaktifkan pentadbir peranti pada bila-bila masa dalam Tetapan Android. Jika anda berbuat demikian, pengesanan buka kunci yang gagal akan berhenti.</p>
+<p>Kunci skrin selamat diperlukan. Android tidak boleh melaporkan percubaan buka kunci yang gagal tanpa PIN, corak atau kata laluan.</p>
+</div>
+<div class="card"><h2>6. Berkongsi</h2>
+<p>Kami tidak menjual maklumat peribadi anda. Maklumat dikongsi hanya dengan pembekal perkhidmatan yang diperlukan untuk mengendalikan apl:</p>
+<ul>
+<li>API Google Gmail untuk menghantar e-mel makluman daripada akaun anda.</li>
+<li>Google Drive hanya apabila anda mendayakan sandaran Drive pada pelan Pro.</li>
+<li>Perkhidmatan Google Play dan AdMob untuk iklan, diagnostik dan perkhidmatan berkaitan.</li>
+<li>Pengebilan Google Play untuk pembelian dan pengurusan langganan.</li>
+<li>Pembekal ini memproses data di bawah dasar privasi mereka sendiri. Bukti dihantar hanya ke alamat Gmail pengguna yang log masuk dan, jika didayakan, Google Drive pengguna yang log masuk.</li>
+</ul>
+</div>
+<div class="card"><h2>7. Tingkah laku penyimpanan, pengekalan dan but semula</h2>
+<p>Bukti yang ditangkap disulitkan pada peranti anda menggunakan kunci yang dipegang oleh Android Keystore dan disimpan dalam storan peribadi apl. Apl lain dan galeri awam tidak boleh membacanya.</p>
+<p>Bukti asal kekal sehingga anda memadamkannya. Apabila anda melaraskan foto, apl menyimpan salinan baharu dan menyimpan yang asal. Kongsi dan Simpan pada peranti buat salinan di luar apl atas permintaan anda.</p>
+<p>Menyahpasang apl akan memadamkan bukti peribadinya. Salinan yang anda eksport, kongsi atau e-mel kekal di tempat anda menyimpan atau menghantarnya.</p>
+<p>E-mel makluman kekal dalam akaun Gmail anda sehingga anda memadamkannya. Pembangun tidak mengendalikan pelayan yang menyimpan bukti anda.</p>
+<p>Selepas but semula, Android memastikan data apl dikunci sehingga buka kunci pertama. LockWatcher menyiarkan pemberitahuan yang meminta anda membuka kunci sekali, kemudian perlindungan disambung semula secara automatik.</p>
+</div>
+<div class="card"><h2>8. Keselamatan</h2>
+<p>Permintaan rangkaian kepada perkhidmatan Google menggunakan HTTPS. Apl tidak menyimpan kata laluan Google anda. Akses OAuth dan token muat semula diuruskan oleh pustaka OAuth pada peranti anda.</p>
+<p>Bukti disulitkan dalam keadaan senyap dengan AES-GCM dan kunci induk Android Keystore. Tiada kaedah penghantaran atau penyimpanan yang selamat sepenuhnya.</p>
+</div>
+<div class="card"><h2>9. Pilihan dan pemadaman anda</h2>
+<ul>
+<li>Tolak kebenaran kamera, lokasi, mikrofon atau pemberitahuan dalam Tetapan Android.</li>
+<li>Nyahaktifkan pentadbir peranti dalam Tetapan Android.</li>
+<li>Log keluar daripada Google dalam apl.</li>
+<li>Padamkan bukti dalam Loker Bukti apl.</li>
+<li>Eksport atau kongsi salinan sebelum memadamkan bukti jika anda perlu menyimpannya.</li>
+<li>Padam e-mel makluman daripada akaun Gmail anda.</li>
+<li>Hubungi <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> untuk pertanyaan privasi atau bantuan pemadaman.</li>
+</ul>
+</div>
+<div class="card"><h2>10. Kanak-kanak</h2>
+<p>Apl ini tidak ditujukan kepada kanak-kanak di bawah umur 13 tahun. Kami tidak sengaja mengumpul maklumat peribadi daripada kanak-kanak di bawah umur 13 tahun. Jika anda percaya kanak-kanak telah memberikan maklumat, hubungi kami supaya kami boleh membantu mengalihkannya.</p>
+</div>
+<div class="card"><h2>11. Perubahan</h2>
+<p>Kami mungkin mengemas kini dasar ini apabila apl atau keperluan undang-undang berubah. Tarikh kuat kuasa di bahagian atas menunjukkan versi terkini. Perubahan bahan akan ditunjukkan pada halaman ini.</p>
+</div>
+<div class="card"><h2>12. Kenalan</h2>
+<p><strong>LockWatcher - Selfie Penceroboh</strong><br>E-mel: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Selfie Penceroboh</footer>
+</section><section class="policy" id="policy-hi" data-lang="hi" lang="hi" dir="ltr" hidden>
+<h1>गोपनीयता नीति</h1>
+<div class='updated'><strong>LockWatcher के लिए - इंट्रूडर सेल्फी</strong> (पैकेज <code>com.intruderselfie.app</code>) · 14 दिसंबर 2026 से प्रभावी</div>
+<div class='card'><h2>1. हम कौन हैं</h2>
+<p>__ब्रांड__ - इंट्रूडर सेल्फी एक एंड्रॉइड सुरक्षा ऐप है जो अनलॉक के बार-बार विफल प्रयासों के बाद सबूत कैप्चर कर सकता है और साइन-इन किए गए उपयोगकर्ता को एक अलर्ट ईमेल भेज सकता है।</p>
+<p>गोपनीयता संपर्क: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class='card'><h2>2. जानकारी जिसे ऐप संभालता है</h2>
+<ul>
+<li>Google खाता विवरण: साइन इन करने के लिए उपयोग किया गया आपका ईमेल पता और मूल प्रोफ़ाइल जानकारी।</li>
+<li>जीमेल अनुमति: आपकी ओर से ईमेल भेजने की अनुमति। ऐप केवल आपके साइन-इन ईमेल पते पर अलर्ट ईमेल भेजने के लिए gmail.send स्कोप का उपयोग करता है। यह आपका इनबॉक्स नहीं पढ़ता.</li>
+<li>कैमरा फ़ोटो और वीडियो: आपकी योजना और सेटिंग्स के अनुसार असफल अनलॉक प्रयासों के बाद कैप्चर की गई छवियां और लघु वीडियो।</li>
+<li>स्थान: अलर्ट के समय डिवाइस का अनुमानित या सटीक स्थान, ईमेल में शामिल है। आप स्थान की अनुमति अस्वीकार कर सकते हैं.</li>
+<li>डिवाइस जानकारी: डिवाइस मॉडल, निर्माता, एंड्रॉइड संस्करण, टाइमस्टैम्प और ऐप सेटिंग्स अलर्ट ईमेल में शामिल हैं।</li>
+<li>ऐप सेटिंग्स और पिन: प्राथमिकताएं जैसे अलर्ट थ्रेशोल्ड और थीम। एक पिन केवल डिवाइस पर सॉल्टेड PBKDF2 हैश के रूप में संग्रहीत किया जाता है।</li>
+<li>डिलीवरी मेटाडेटा: यदि कोई अलर्ट ईमेल या ड्राइव अपलोड विफल हो जाता है, तो ऐप विफल डिलीवरी विवरण और साक्ष्य संदर्भ स्थानीय रूप से रखता है ताकि आप पुनः प्रयास कर सकें।</li>
+<li>खरीदारी: सदस्यता और इन-ऐप खरीदारी स्थिति Google Play बिलिंग द्वारा संसाधित।</li>
+<li>विज्ञापन और डायग्नोस्टिक्स: Google AdMob और Google Play सेवाएं डिवाइस पहचानकर्ताओं, अनुमानित स्थान, विज्ञापन इंटरैक्शन और डायग्नोस्टिक डेटा को Google की नीतियों के अनुसार संसाधित कर सकती हैं।</li>
+</ul>
+</div>
+<div class='card'><h2>3. जीमेल एपीआई सीमित उपयोग</h2>
+<p>LockWatcher Google API से प्राप्त जानकारी का उपयोग और स्थानांतरण सीमित उपयोग आवश्यकताओं सहित <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API सेवाएँ उपयोगकर्ता डेटा नीति</a> का पालन करता है।</p>
+<p>जीमेल अनुमति का उपयोग केवल साइन-इन किए गए उपयोगकर्ता को सुरक्षा चेतावनी ईमेल भेजने के लिए किया जाता है, जिसमें कैप्चर किए गए साक्ष्य संलग्न होते हैं। ऐप इनबॉक्स संदेशों को नहीं पढ़ता है, विज्ञापन, प्रोफ़ाइलिंग या पुनर्विक्रय के लिए जीमेल डेटा का उपयोग नहीं करता है, या जीमेल डेटा को किसी और को स्थानांतरित नहीं करता है।</p>
+<p>ऐप समय-समय पर OAuth टोकन जानकारी का उपयोग करके सत्यापित करता है कि जीमेल एक्सेस अभी भी मान्य है या नहीं। यह इस जांच के लिए अतिरिक्त जीमेल स्कोप का अनुरोध नहीं करता है।</p>
+</div>
+<div class='card'><h2>4. जानकारी का उपयोग कैसे किया जाता है</h2>
+<ul>
+<li>बार-बार विफल अनलॉक प्रयासों का पता लगाएं।</li>
+<li>फोटो, वीडियो और स्थान साक्ष्य कैप्चर करें।</li>
+<li>ऐप-प्राइवेट स्टोरेज में एन्क्रिप्टेड साक्ष्य संग्रहीत करें। साक्ष्य सार्वजनिक गैलरी में दिखाई नहीं देते।</li>
+<li>अलर्ट और सबूत अपने जीमेल पते पर ईमेल करें।</li>
+<li>किसी विफल ईमेल या ड्राइव अपलोड को केवल तभी पुनः प्रयास करें जब आप इसका अनुरोध करें।</li>
+<li>आपको साक्ष्य लॉकर में साक्ष्य देखने, समायोजित करने, साझा करने, निर्यात करने या हटाने की सुविधा देता है।</li>
+<li>Google ड्राइव पर मूल साक्ष्य तभी अपलोड करें जब प्रो प्लान पर ड्राइव बैकअप सक्षम हो।</li>
+<li>सदस्यता संसाधित करें और मुफ़्त उपयोगकर्ताओं को विज्ञापन दिखाएं।</li>
+</ul>
+</div>
+<div class='card'><h2>5. डिवाइस प्रशासक की अनुमति</h2>
+<p>एंड्रॉइड डिवाइस व्यवस्थापक को अनलॉक प्रयासों के विफल होने की रिपोर्ट देता है। LockWatcher केवल विफल अनलॉक प्रयासों को गिनने और कैप्चर प्रवाह शुरू करने के लिए डिवाइस-एडमिन एक्सेस का अनुरोध करता है।</p>
+<p>ऐप डिवाइस को लॉक करने या वाइप करने की अनुमति का अनुरोध नहीं करता है। आप एंड्रॉइड सेटिंग्स में किसी भी समय डिवाइस एडमिन को निष्क्रिय कर सकते हैं। यदि आप ऐसा करते हैं, तो असफल-अनलॉक का पता लगाना बंद हो जाता है।</p>
+<p>एक सुरक्षित स्क्रीन लॉक आवश्यक है. एंड्रॉइड पिन, पैटर्न या पासवर्ड के बिना असफल अनलॉक प्रयासों की रिपोर्ट नहीं कर सकता।</p>
+</div>
+<div class='card'><h2>6. साझा करना</h2>
+<p>हम आपकी व्यक्तिगत जानकारी नहीं बेचते हैं। जानकारी केवल ऐप को संचालित करने के लिए आवश्यक सेवा प्रदाताओं के साथ साझा की जाती है:</p>
+<ul>
+<li>आपके खाते से अलर्ट ईमेल भेजने के लिए Google Gmail API।</li>
+<li>Google ड्राइव केवल तभी जब आप प्रो प्लान पर ड्राइव बैकअप सक्षम करते हैं।</li>
+<li>विज्ञापनों, डायग्नोस्टिक्स और संबंधित सेवाओं के लिए Google Play सेवाएं और AdMob।</li>
+<li>खरीदारी और सदस्यता प्रबंधन के लिए Google Play बिलिंग।</li>
+<li>ये प्रदाता अपनी गोपनीयता नीतियों के तहत डेटा संसाधित करते हैं। साक्ष्य केवल साइन-इन उपयोगकर्ता के जीमेल पते पर भेजा जाता है और, यदि सक्षम किया गया है, तो साइन-इन उपयोगकर्ता के Google ड्राइव पर भेजा जाता है।</li>
+</ul>
+</div>
+<div class='card'><h2>7. भंडारण, अवधारण और रीबूट व्यवहार</h2>
+<p>कैप्चर किए गए साक्ष्य को एंड्रॉइड कीस्टोर द्वारा रखी गई कुंजी का उपयोग करके आपके डिवाइस पर एन्क्रिप्ट किया गया है और ऐप-प्राइवेट स्टोरेज में संग्रहीत किया गया है। अन्य ऐप्स और सार्वजनिक गैलरी इसे नहीं पढ़ सकते।</p>
+<p>मूल साक्ष्य तब तक बना रहता है जब तक आप उसे हटा नहीं देते। जब आप किसी फ़ोटो को समायोजित करते हैं, तो ऐप एक नई प्रतिलिपि सहेजता है और मूल को रखता है। आपके अनुरोध पर ऐप के बाहर प्रतियां बनाकर डिवाइस पर साझा करें और सहेजें।</p>
+<p>ऐप को अनइंस्टॉल करने से इसके निजी सबूत मिट जाते हैं। आपके द्वारा निर्यात की गई, साझा की गई या ईमेल की गई प्रतियां वहीं रहती हैं जहां आपने उन्हें सहेजा या भेजा था।</p>
+<p>चेतावनी ईमेल आपके जीमेल खाते में तब तक रहती हैं जब तक आप उन्हें हटा नहीं देते। डेवलपर ऐसा सर्वर संचालित नहीं करता जो आपके साक्ष्य संग्रहीत करता हो।</p>
+<p>रीबूट के बाद, एंड्रॉइड ऐप डेटा को पहले अनलॉक तक लॉक रखता है। LockWatcher एक अधिसूचना पोस्ट करता है जिसमें आपसे एक बार अनलॉक करने के लिए कहा जाता है, फिर सुरक्षा स्वचालित रूप से फिर से शुरू हो जाती है।</p>
+</div>
+<div class='card'><h2>8. सुरक्षा</h2>
+<p>Google सेवाओं के लिए नेटवर्क अनुरोध HTTPS का उपयोग करते हैं। ऐप आपका Google पासवर्ड संग्रहीत नहीं करता है. OAuth एक्सेस और रिफ्रेश टोकन आपके डिवाइस पर OAuth लाइब्रेरी द्वारा प्रबंधित किए जाते हैं।</p>
+<p>साक्ष्य को AES-GCM और Android Keystore मास्टर कुंजी के साथ एन्क्रिप्ट किया गया है। ट्रांसमिशन या भंडारण का कोई भी तरीका पूरी तरह से सुरक्षित नहीं है।</p>
+</div>
+<div class='card'><h2>9. आपकी पसंद और विलोपन</h2>
+<ul>
+<li>एंड्रॉइड सेटिंग्स में कैमरा, स्थान, माइक्रोफ़ोन या अधिसूचना अनुमतियां अस्वीकार करें।</li>
+<li>एंड्रॉइड सेटिंग्स में डिवाइस एडमिन को निष्क्रिय करें।</li>
+<li>ऐप में Google से साइन आउट करें।</li>
+<li>ऐप के एविडेंस लॉकर में सबूत हटाएं।</li>
+<li>यदि आपको साक्ष्य रखना आवश्यक हो तो उसे हटाने से पहले एक प्रति निर्यात करें या साझा करें।</li>
+<li>अपने जीमेल खाते से अलर्ट ईमेल हटाएं।</li>
+<li>गोपनीयता संबंधी प्रश्नों या हटाने में सहायता के लिए <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> से संपर्क करें।</li>
+</ul>
+</div>
+<div class='card'><h2>10. बच्चे</h2>
+<p>ऐप 13 साल से कम उम्र के बच्चों के लिए नहीं है। हम जानबूझकर 13 साल से कम उम्र के बच्चों से व्यक्तिगत जानकारी एकत्र नहीं करते हैं। यदि आपको लगता है कि किसी बच्चे ने जानकारी प्रदान की है, तो हमसे संपर्क करें ताकि हम इसे हटाने में मदद कर सकें।</p>
+</div>
+<div class='card'><h2>11. परिवर्तन</h2>
+<p>ऐप या कानूनी आवश्यकताएं बदलने पर हम इस नीति को अपडेट कर सकते हैं। शीर्ष पर प्रभावी तिथि नवीनतम संस्करण दिखाती है। भौतिक परिवर्तन इस पृष्ठ पर दिखाई देंगे।</p>
+</div>
+<div class='card'><h2>12. संपर्क करें</h2>
+<p><strong>__ब्रांड__ - घुसपैठिया सेल्फी</strong><br>ईमेल: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<फुटर>© 2026 __ब्रांड__ - घुसपैठिए सेल्फी</फुटर>
+</section><section class="policy" id="policy-ar" data-lang="ar" lang="ar" dir="rtl" hidden>
+<h1>سياسة الخصوصية</h1>
+<div class="updated">لـ <strong>LockWatcher - صورة ذاتية للمتطفل</strong> (الحزمة <code>com.intruderselfie.app</code>) · اعتبارًا من 14 كانون الأول (ديسمبر) 2026</div>
+<div class="card"><h2>1. من نحن</h2>
+<p>LockWatcher - Intruder Selfie هو تطبيق أمان Android يمكنه التقاط الأدلة بعد محاولات إلغاء القفل الفاشلة المتكررة وإرسال رسالة تنبيه عبر البريد الإلكتروني إلى المستخدم الذي سجل الدخول.</p>
+<p>جهة اتصال الخصوصية: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2. المعلومات التي يتعامل معها التطبيق</h2>
+<ul>
+<li>تفاصيل حساب Google: عنوان بريدك الإلكتروني ومعلومات الملف الشخصي الأساسية المستخدمة لتسجيل الدخول.</li>
+<li>إذن Gmail: إذن لإرسال بريد إلكتروني نيابةً عنك. يستخدم التطبيق نطاق gmail.send فقط لإرسال رسائل بريد إلكتروني تنبيهية إلى عنوان بريدك الإلكتروني الذي قمت بتسجيل الدخول به. ولا يقرأ البريد الوارد الخاص بك.</li>
+<li>صور ومقاطع فيديو الكاميرا: الصور ومقاطع الفيديو القصيرة التي تم التقاطها بعد محاولات إلغاء القفل الفاشلة، وفقًا لخطتك وإعداداتك.</li>
+<li>الموقع: الموقع التقريبي أو الدقيق للجهاز في وقت التنبيه، وهو مضمن في البريد الإلكتروني. يمكنك رفض إذن تحديد الموقع.</li>
+<li>معلومات الجهاز: طراز الجهاز والشركة المصنعة وإصدار Android والطوابع الزمنية وإعدادات التطبيق المضمنة في رسائل البريد الإلكتروني التنبيهية.</li>
+<li>إعدادات التطبيق ورمز PIN: التفضيلات مثل حد التنبيه والموضوع. يتم تخزين رقم التعريف الشخصي فقط كتجزئة PBKDF2 مملحة على الجهاز.</li>
+<li>البيانات الوصفية للتسليم: في حالة فشل رسالة تنبيه عبر البريد الإلكتروني أو تحميل Drive، يحتفظ التطبيق بتفاصيل التسليم الفاشلة ومراجع الأدلة محليًا حتى تتمكن من إعادة المحاولة.</li>
+<li>المشتريات: تتم معالجة حالة الاشتراك والشراء داخل التطبيق بواسطة Google Play Billing.</li>
+<li>الإعلانات والتشخيصات: يجوز لخدمات Google AdMob وGoogle Play معالجة معرفات الأجهزة والموقع التقريبي والتفاعلات الإعلانية والبيانات التشخيصية كما هو موضح في سياسات Google.</li>
+</ul>
+</div>
+<div class="card"><h2>3. الاستخدام المحدود لواجهة برمجة تطبيقات Gmail</h2>
+<p>LockWatcher يلتزم استخدام المعلومات الواردة من Google APIs ونقلها بـ <a href="https://developers.google.com/terms/api-services-user-data-policy">سياسة بيانات مستخدم خدمات Google API</a>، بما في ذلك متطلبات الاستخدام المحدود.</p>
+<p>يتم استخدام إذن Gmail فقط لإرسال رسائل بريد إلكتروني للتنبيه الأمني إلى المستخدم الذي قام بتسجيل الدخول، مع إرفاق الأدلة التي تم التقاطها. لا يقرأ التطبيق رسائل البريد الوارد، ولا يستخدم بيانات Gmail للإعلان أو جمع البيانات أو إعادة البيع، أو ينقل بيانات Gmail إلى أي شخص آخر.</p>
+<p>يتحقق التطبيق بشكل دوري مما إذا كان الوصول إلى Gmail لا يزال صالحًا باستخدام معلومات رمز OAuth المميز. ولا يطلب نطاق Gmail إضافيًا لهذا الفحص.</p>
+</div>
+<div class="card"><h2>4. كيف يتم استخدام المعلومات</h2>
+<ul>
+<li>اكتشاف محاولات فتح القفل الفاشلة المتكررة.</li>
+<li>التقاط الصور والفيديو وأدلة الموقع.</li>
+<li>قم بتخزين الأدلة المشفرة في مساحة تخزين خاصة بالتطبيق. لا تظهر الأدلة في المعرض العام.</li>
+<li>أرسل التنبيه والأدلة بالبريد الإلكتروني إلى عنوان Gmail الخاص بك.</li>
+<li>أعد محاولة إرسال بريد إلكتروني فاشل أو تحميل Drive فقط عندما تطلب ذلك.</li>
+<li>يتيح لك عرض الأدلة أو تعديلها أو مشاركتها أو تصديرها أو حذفها في Evidence Locker.</li>
+<li>قم بتحميل الأدلة الأصلية إلى Google Drive فقط عند تمكين النسخ الاحتياطي لـ Drive في الخطة الاحترافية.</li>
+<li>معالجة الاشتراكات وعرض الإعلانات للمستخدمين المجانيين.</li>
+</ul>
+</div>
+<div class="card"><h2>5. إذن مسؤول الجهاز</h2>
+<p>فشلت تقارير Android في فتح محاولات مشرف الجهاز. يطلب LockWatcher وصول مسؤول الجهاز فقط لحساب محاولات إلغاء القفل الفاشلة وبدء تدفق الالتقاط.</p>
+<p>لا يطلب التطبيق إذنًا لقفل الجهاز أو مسح بياناته. يمكنك إلغاء تنشيط مسؤول الجهاز في أي وقت من خلال إعدادات Android. إذا قمت بذلك، فسيتوقف اكتشاف فشل إلغاء القفل.</p>
+<p>مطلوب قفل شاشة آمن. لا يمكن لنظام Android الإبلاغ عن محاولات إلغاء القفل الفاشلة بدون رقم التعريف الشخصي أو النمط أو كلمة المرور.</p>
+</div>
+<div class="card"><h2>6. المشاركة</h2>
+<p>نحن لا نبيع معلوماتك الشخصية. تتم مشاركة المعلومات فقط مع مقدمي الخدمة اللازمين لتشغيل التطبيق:</p>
+<ul>
+<li>Google Gmail API لإرسال رسائل بريد إلكتروني تنبيهية من حسابك.</li>
+<li>Google Drive فقط عند تمكين النسخ الاحتياطي لـ Drive على خطة Pro.</li>
+<li>خدمات Google Play وAdMob للإعلانات وبيانات التشخيص والخدمات ذات الصلة.</li>
+<li>فواتير Google Play للمشتريات وإدارة الاشتراكات.</li>
+<li>يقوم هؤلاء المزودون بمعالجة البيانات بموجب سياسات الخصوصية الخاصة بهم. يتم إرسال الأدلة فقط إلى عنوان Gmail الخاص بالمستخدم الذي سجل الدخول، وإذا تم تمكينه، إلى Google Drive الخاص بالمستخدم الذي سجل الدخول.</li>
+</ul>
+</div>
+<div class="card"><h2>7. سلوك التخزين والاحتفاظ وإعادة التشغيل</h2>
+<p>يتم تشفير الأدلة الملتقطة على جهازك باستخدام مفتاح يحتفظ به Android Keystore ويتم تخزينها في وحدة تخزين خاصة بالتطبيق. ولا يمكن للتطبيقات الأخرى والمعرض العام قراءتها.</p>
+<p>يظل الدليل الأصلي حتى تقوم بحذفه. عندما تقوم بضبط صورة، يقوم التطبيق بحفظ نسخة جديدة ويحتفظ بالأصل. يمكنك المشاركة والحفظ على الجهاز وإنشاء نسخ خارج التطبيق بناءً على طلبك.</p>
+<p>يؤدي إلغاء تثبيت التطبيق إلى حذف الأدلة الخاصة به. تظل النسخ التي قمت بتصديرها أو مشاركتها أو إرسالها عبر البريد الإلكتروني حيث حفظتها أو أرسلتها.</p>
+<p>تظل رسائل البريد الإلكتروني التنبيهية في حساب Gmail الخاص بك حتى تقوم بحذفها. لا يقوم المطور بتشغيل خادم يقوم بتخزين الأدلة الخاصة بك.</p>
+<p>بعد إعادة التشغيل، يحتفظ Android ببيانات التطبيق مقفلة حتى يتم إلغاء القفل للمرة الأولى. ينشر LockWatcher إشعارًا يطلب منك إلغاء القفل مرة واحدة، ثم يتم استئناف الحماية تلقائيًا.</p>
+</div>
+<div class="card"><h2>8. الأمان</h2>
+<p>تستخدم طلبات الشبكة لخدمات Google HTTPS. لا يخزن التطبيق كلمة مرور Google الخاصة بك. تتم إدارة الوصول إلى OAuth ورموز التحديث بواسطة مكتبة OAuth على جهازك.</p>
+<p>يتم تشفير الأدلة أثناء عدم النشاط باستخدام AES-GCM ومفتاح Android Keystore الرئيسي. لا توجد طريقة آمنة تمامًا للنقل أو التخزين.</p>
+</div>
+<div class="card"><h2>9. اختياراتك وحذفك</h2>
+<ul>
+<li>رفض أذونات الكاميرا أو الموقع أو الميكروفون أو الإشعارات في إعدادات Android.</li>
+<li>قم بإلغاء تنشيط مسؤول الجهاز في إعدادات Android.</li>
+<li>سجل الخروج من Google في التطبيق.</li>
+<li>احذف الأدلة الموجودة في Evidence Locker بالتطبيق.</li>
+<li>قم بتصدير نسخة أو مشاركتها قبل حذف الدليل إذا كنت تريد الاحتفاظ بها.</li>
+<li>احذف رسائل البريد الإلكتروني التنبيهية من حساب Gmail الخاص بك.</li>
+<li>اتصل بـ <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> لطرح الأسئلة المتعلقة بالخصوصية أو المساعدة في الحذف.</li>
+</ul>
+</div>
+<div class="card"><h2>10. الأطفال</h2>
+<p>التطبيق غير موجه للأطفال دون سن 13 عامًا. ونحن لا نجمع معلومات شخصية عن عمد من الأطفال دون سن 13 عامًا. إذا كنت تعتقد أن أحد الأطفال قد قدم معلومات، فاتصل بنا حتى نتمكن من المساعدة في إزالتها.</p>
+</div>
+<div class="card"><h2>11. التغييرات</h2>
+<p>يجوز لنا تحديث هذه السياسة عندما يتغير التطبيق أو المتطلبات القانونية. يُظهر تاريخ السريان في الجزء العلوي أحدث إصدار. سوف تنعكس التغييرات المادية على هذه الصفحة.</p>
+</div>
+<div class="card"><h2>12. اتصل</h2>
+<p><strong>LockWatcher - صورة ذاتية للمتطفل</strong><br>البريد الإلكتروني: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - صورة ذاتية للمتطفل</footer>
+</section><section class="policy" id="policy-es" data-lang="es" lang="es" dir="ltr" hidden>
+<h1>Política de Privacidad</h1>
+<div class="updated">Para <strong>LockWatcher - Intruder Selfie</strong> (paquete <code>com.intruderselfie.app</code>) · A partir del 14 de diciembre de 2026</div>
+<div class="tarjeta"><h2>1. Quienes somos</h2>
+<p>LockWatcher: Intruder Selfie es una aplicación de seguridad de Android que puede capturar evidencia después de repetidos intentos fallidos de desbloqueo y enviar un correo electrónico de alerta al usuario que inició sesión.</p>
+<p>Contacto de privacidad: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="tarjeta"><h2>2. Información que maneja la aplicación</h2>
+<ul>
+<li>Detalles de la cuenta de Google: su dirección de correo electrónico y la información básica del perfil utilizada para iniciar sesión.</li>
+<li>Permiso de Gmail: permiso para enviar correos electrónicos en su nombre. La aplicación utiliza el alcance gmail.send solo para enviar correos electrónicos de alerta a su propia dirección de correo electrónico registrada. No lee tu bandeja de entrada.</li>
+<li>Fotos y vídeos de la cámara: imágenes y vídeos cortos capturados después de intentos fallidos de desbloqueo, según tu plan y configuración.</li>
+<li>Ubicación: ubicación aproximada o precisa del dispositivo en el momento de una alerta, incluida en el correo electrónico. Puedes denegar el permiso de ubicación.</li>
+<li>Información del dispositivo: modelo del dispositivo, fabricante, versión de Android, marcas de tiempo y configuración de la aplicación incluidos en los correos electrónicos de alerta.</li>
+<li>Configuración de la aplicación y PIN: preferencias como umbral de alerta y tema. Un PIN se almacena únicamente como un hash PBKDF2 salado en el dispositivo.</li>
+<li>Metadatos de entrega: si falla un correo electrónico de alerta o la carga de Drive, la aplicación conserva los detalles de la entrega fallida y las referencias de evidencia localmente para que puedas volver a intentarlo.</li>
+<li>Compras: estado de suscripción y compra desde la aplicación procesado por Facturación de Google Play.</li>
+<li>Anuncios y diagnósticos: los servicios Google AdMob y Google Play pueden procesar identificadores de dispositivos, ubicación aproximada, interacciones publicitarias y datos de diagnóstico como se describe en las políticas de Google.</li>
+</ul>
+</div>
+<div class="tarjeta"><h2>3. Uso limitado de la API de Gmail</h2>
+<p>El uso de LockWatcher y la transferencia de información recibida de las API de Google se ajustan a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<p>El permiso de Gmail se utiliza únicamente para enviar correos electrónicos de alerta de seguridad al usuario que ha iniciado sesión, con la evidencia capturada adjunta. La aplicación no lee los mensajes de la bandeja de entrada, no utiliza datos de Gmail para publicidad, elaboración de perfiles o reventa, ni transfiere datos de Gmail a nadie más.</p>
+<p>La aplicación verifica periódicamente si el acceso a Gmail sigue siendo válido utilizando la información del token de OAuth. No solicita un alcance adicional de Gmail para esta verificación.</p>
+</div>
+<div class="tarjeta"><h2>4. Cómo se utiliza la información</h2>
+<ul>
+<li>Detecta repetidos intentos fallidos de desbloqueo.</li>
+<li>Capture fotografías, vídeos y pruebas de ubicación.</li>
+<li>Almacene evidencia cifrada en un almacenamiento privado de la aplicación. La evidencia no aparece en la galería pública.</li>
+<li>Envíe por correo electrónico la alerta y la evidencia a su propia dirección de Gmail.</li>
+<li>Vuelva a intentar cargar un correo electrónico o Drive fallido solo cuando lo solicite.</li>
+<li>Le permite ver, ajustar, compartir, exportar o eliminar pruebas en Evidence Locker.</li>
+<li>Sube pruebas originales a Google Drive solo cuando la copia de seguridad de Drive esté habilitada en un plan Pro.</li>
+<li>Procesar suscripciones y mostrar anuncios a los usuarios gratuitos.</li>
+</ul>
+</div>
+<div class="tarjeta"><h2>5. Permiso de administrador del dispositivo</h2>
+<p>Android informa los intentos fallidos de desbloqueo al administrador del dispositivo. LockWatcher solicita acceso de administrador del dispositivo solo para contar los intentos fallidos de desbloqueo e iniciar el flujo de captura.</p>
+<p>La aplicación no solicita permiso para bloquear o borrar el dispositivo. Puede desactivar el administrador del dispositivo en cualquier momento en la Configuración de Android. Si lo haces, se detendrá la detección de desbloqueo fallido.</p>
+<p>Se requiere un bloqueo de pantalla seguro. Android no puede informar intentos fallidos de desbloqueo sin un PIN, patrón o contraseña.</p>
+</div>
+<div class="tarjeta"><h2>6. Compartir</h2>
+<p>No vendemos su información personal. La información se comparte únicamente con los proveedores de servicios necesarios para operar la aplicación:</p>
+<ul>
+<li>API de Google Gmail para enviar correos electrónicos de alerta desde su cuenta.</li>
+<li>Google Drive solo cuando habilitas la copia de seguridad de Drive en un plan Pro.</li>
+<li>Servicios de Google Play y AdMob para anuncios, diagnósticos y servicios relacionados.</li>
+<li>Facturación de Google Play para compras y gestión de suscripciones.</li>
+<li>Estos proveedores procesan datos según sus propias políticas de privacidad. La evidencia se envía únicamente a la dirección de Gmail del usuario que inició sesión y, si está habilitada, a Google Drive del usuario que inició sesión.</li>
+</ul>
+</div>
+<div class="tarjeta"><h2>7. Comportamiento de almacenamiento, retención y reinicio</h2>
+<p>La evidencia capturada se cifra en su dispositivo usando una clave mantenida por Android Keystore y almacenada en el almacenamiento privado de la aplicación. Otras aplicaciones y la galería pública no pueden leerlo.</p>
+<p>La evidencia original permanece hasta que la elimines. Cuando ajustas una foto, la aplicación guarda una nueva copia y conserva el original. Compartir y guardar en el dispositivo crea copias fuera de la aplicación cuando lo solicites.</p>
+<p>Al desinstalar la aplicación se elimina su evidencia privada. Las copias que exportó, compartió o envió por correo electrónico permanecen donde las guardó o envió.</p>
+<p>Los correos electrónicos de alerta permanecen en su cuenta de Gmail hasta que los elimine. El desarrollador no opera un servidor que almacene su evidencia.</p>
+<p>Después de reiniciar, Android mantiene los datos de la aplicación bloqueados hasta el primer desbloqueo. LockWatcher publica una notificación pidiéndole que desbloquee una vez y luego la protección se reanuda automáticamente.</p>
+</div>
+<div class="tarjeta"><h2>8. Seguridad</h2>
+<p>Las solicitudes de red a los servicios de Google utilizan HTTPS. La aplicación no almacena su contraseña de Google. Los tokens de actualización y acceso de OAuth son administrados por la biblioteca de OAuth en su dispositivo.</p>
+<p>La evidencia se cifra en reposo con AES-GCM y una clave maestra de Android Keystore. Ningún método de transmisión o almacenamiento es completamente seguro.</p>
+</div>
+<div class="tarjeta"><h2>9. Tus elecciones y eliminación</h2>
+<ul>
+<li>Denegar permisos de cámara, ubicación, micrófono o notificaciones en la configuración de Android.</li>
+<li>Desactivar el administrador del dispositivo en la configuración de Android.</li>
+<li>Cerrar sesión en Google en la aplicación.</li>
+<li>Eliminar pruebas en el casillero de pruebas de la aplicación.</li>
+<li>Exporte o comparta una copia antes de eliminar pruebas si necesita conservarlas.</li>
+<li>Elimine los correos electrónicos de alerta de su cuenta de Gmail.</li>
+<li>Comuníquese con <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> si tiene preguntas sobre privacidad o ayuda para la eliminación.</li>
+</ul>
+</div>
+<div class="tarjeta"><h2>10. Niños</h2>
+<p>La aplicación no está dirigida a niños menores de 13 años. No recopilamos intencionalmente información personal de niños menores de 13 años. Si cree que un niño ha proporcionado información, contáctenos para que podamos ayudarlo a eliminarla.</p>
+</div>
+<div class="tarjeta"><h2>11. Cambios</h2>
+<p>Podemos actualizar esta política cuando cambien la aplicación o los requisitos legales. La fecha de vigencia en la parte superior muestra la última versión. Los cambios materiales se reflejarán en esta página.</p>
+</div>
+<div class="tarjeta"><h2>12. Contacto</h2>
+<p><strong>LockWatcher - Selfie de intruso</strong><br>Correo electrónico: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Selfie de intruso</footer>
+</section><section class="policy" id="policy-id" data-lang="id" lang="id" dir="ltr" hidden>
+<h1>Kebijakan Privasi</h1>
+<div class="updated">Untuk <strong>LockWatcher - Intruder Selfie</strong> (paket <code>com.intruderselfie.app</code>) · Efektif 14 Desember 2026</div>
+<div kelas="kartu"><h2>1. Siapa kami</h2>
+<p>LockWatcher - Intruder Selfie adalah aplikasi keamanan Android yang dapat menangkap bukti setelah upaya membuka kunci yang gagal berulang kali dan mengirimkan email peringatan kepada pengguna yang masuk.</p>
+<p>Kontak privasi: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div kelas="kartu"><h2>2. Informasi yang ditangani aplikasi</h2>
+<ul>
+<li>Detail akun Google: alamat email Anda dan informasi profil dasar yang digunakan untuk masuk.</li>
+<li>Izin Gmail: izin untuk mengirim email atas nama Anda. Aplikasi ini menggunakan cakupan gmail.send hanya untuk mengirim email peringatan ke alamat email Anda yang masuk. Itu tidak membaca kotak masuk Anda.</li>
+<li>Foto dan video kamera: gambar dan video pendek yang diambil setelah upaya membuka kunci gagal, sesuai dengan rencana dan setelan Anda.</li>
+<li>Lokasi: perkiraan atau lokasi tepat perangkat pada saat peringatan, disertakan dalam email. Anda dapat menolak izin lokasi.</li>
+<li>Informasi perangkat: model perangkat, produsen, versi Android, stempel waktu, dan setelan aplikasi disertakan dalam email peringatan.</li>
+<li>Pengaturan aplikasi dan PIN: preferensi seperti ambang peringatan dan tema. PIN hanya disimpan sebagai hash PBKDF2 yang diasinkan di perangkat.</li>
+<li>Metadata pengiriman: jika email peringatan atau unggahan Drive gagal, aplikasi akan menyimpan detail pengiriman yang gagal dan referensi bukti secara lokal sehingga Anda dapat mencoba lagi.</li>
+<li>Pembelian: status langganan dan pembelian dalam aplikasi diproses oleh Layanan Penagihan Google Play.</li>
+<li>Iklan dan diagnostik: Layanan Google AdMob dan Google Play dapat memproses pengenal perangkat, perkiraan lokasi, interaksi iklan, dan data diagnostik seperti yang dijelaskan dalam kebijakan Google.</li>
+</ul>
+</div>
+<div kelas="kartu"><h2>3. Penggunaan terbatas API Gmail</h2>
+<p>LockWatcher penggunaan dan transfer informasi yang diterima dari Google API mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan Google API</a>, termasuk persyaratan Penggunaan Terbatas.</p>
+<p>Izin Gmail hanya digunakan untuk mengirim email peringatan keamanan kepada pengguna yang masuk, dengan melampirkan bukti yang diambil. Aplikasi ini tidak membaca pesan kotak masuk, menggunakan data Gmail untuk iklan, pembuatan profil atau penjualan kembali, atau mentransfer data Gmail ke orang lain.</p>
+<p>Aplikasi secara berkala memverifikasi apakah akses Gmail masih valid menggunakan informasi token OAuth. Itu tidak meminta cakupan Gmail tambahan untuk pemeriksaan ini.</p>
+</div>
+<div kelas="kartu"><h2>4. Bagaimana informasi digunakan</h2>
+<ul>
+<li>Mendeteksi upaya membuka kunci yang gagal berulang kali.</li>
+<li>Ambil foto, video, dan bukti lokasi.</li>
+<li>Simpan bukti yang dienkripsi dalam penyimpanan pribadi aplikasi. Bukti tidak muncul di galeri publik.</li>
+<li>Kirimkan pemberitahuan dan bukti melalui email ke alamat Gmail Anda sendiri.</li>
+<li>Coba lagi email atau unggahan Drive yang gagal hanya jika Anda memintanya.</li>
+<li>Memungkinkan Anda melihat, menyesuaikan, membagikan, mengekspor, atau menghapus bukti di Loker Bukti.</li>
+<li>Unggah bukti asli ke Google Drive hanya jika cadangan Drive diaktifkan pada paket Pro.</li>
+<li>Memproses langganan dan menampilkan iklan kepada pengguna gratis.</li>
+</ul>
+</div>
+<div kelas="kartu"><h2>5. Izin administrator perangkat</h2>
+<p>Android melaporkan upaya membuka kunci yang gagal kepada administrator perangkat. LockWatcher meminta akses admin perangkat hanya untuk menghitung upaya membuka kunci yang gagal dan memulai alur pengambilan.</p>
+<p>Aplikasi tidak meminta izin untuk mengunci atau menghapus perangkat. Anda dapat menonaktifkan admin perangkat kapan saja di Pengaturan Android. Jika Anda melakukannya, deteksi pembukaan kunci yang gagal akan berhenti.</p>
+<p>Kunci layar yang aman diperlukan. Android tidak dapat melaporkan upaya membuka kunci yang gagal tanpa PIN, pola, atau sandi.</p>
+</div>
+<div kelas="kartu"><h2>6. Berbagi</h2>
+<p>Kami tidak menjual informasi pribadi Anda. Informasi hanya dibagikan kepada penyedia layanan yang diperlukan untuk mengoperasikan aplikasi:</p>
+<ul>
+<li>API Google Gmail untuk mengirim email peringatan dari akun Anda.</li>
+<li>Google Drive hanya jika Anda mengaktifkan pencadangan Drive pada paket Pro.</li>
+<li>Layanan Google Play dan AdMob untuk iklan, diagnostik, dan layanan terkait.</li>
+<li>Penagihan Google Play untuk pembelian dan pengelolaan langganan.</li>
+<li>Penyedia ini memproses data berdasarkan kebijakan privasi mereka sendiri. Bukti hanya dikirim ke alamat Gmail pengguna yang login dan, jika diaktifkan, ke Google Drive pengguna yang login.</li>
+</ul>
+</div>
+<div kelas="kartu"><h2>7. Perilaku penyimpanan, retensi, dan reboot</h2>
+<p>Bukti yang diambil dienkripsi di perangkat Anda menggunakan kunci yang disimpan oleh Android Keystore dan disimpan di penyimpanan pribadi aplikasi. Aplikasi lain dan galeri publik tidak dapat membacanya.</p>
+<p>Bukti asli tetap ada sampai Anda menghapusnya. Saat Anda menyesuaikan foto, aplikasi menyimpan salinan baru dan menyimpan yang asli. Bagikan dan Simpan ke perangkat, buat salinan di luar aplikasi sesuai permintaan Anda.</p>
+<p>Mencopot pemasangan aplikasi akan menghapus bukti pribadinya. Salinan yang Anda ekspor, bagikan, atau kirim melalui email tetap berada di tempat Anda menyimpan atau mengirimkannya.</p>
+<p>Email peringatan tetap ada di akun Gmail Anda sampai Anda menghapusnya. Pengembang tidak mengoperasikan server yang menyimpan bukti Anda.</p>
+<p>Setelah reboot, Android tetap mengunci data aplikasi hingga pembukaan kunci pertama. LockWatcher memposting notifikasi yang meminta Anda membuka kunci satu kali, lalu perlindungan dilanjutkan secara otomatis.</p>
+</div>
+<div kelas="kartu"><h2>8. Keamanan</h2>
+<p>Permintaan jaringan ke layanan Google menggunakan HTTPS. Aplikasi ini tidak menyimpan kata sandi Google Anda. Akses OAuth dan token penyegaran dikelola oleh perpustakaan OAuth di perangkat Anda.</p>
+<p>Bukti dienkripsi saat disimpan dengan AES-GCM dan kunci master Android Keystore. Tidak ada metode transmisi atau penyimpanan yang sepenuhnya aman.</p>
+</div>
+<div kelas="kartu"><h2>9. Pilihan dan penghapusan Anda</h2>
+<ul>
+<li>Tolak izin kamera, lokasi, mikrofon, atau notifikasi di Setelan Android.</li>
+<li>Nonaktifkan admin perangkat di Setelan Android.</li>
+<li>Keluar dari Google di aplikasi.</li>
+<li>Hapus bukti di Pengunci Bukti aplikasi.</li>
+<li>Ekspor atau bagikan salinannya sebelum menghapus bukti jika Anda perlu menyimpannya.</li>
+<li>Hapus email peringatan dari akun Gmail Anda.</li>
+<li>Hubungi <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> untuk pertanyaan privasi atau bantuan penghapusan.</li>
+</ul>
+</div>
+<div class="kartu"><h2>10. Anak-anak</h2>
+<p>Aplikasi ini tidak ditujukan untuk anak-anak di bawah 13 tahun. Kami tidak dengan sengaja mengumpulkan informasi pribadi dari anak-anak di bawah 13 tahun. Jika Anda yakin ada anak yang memberikan informasi, hubungi kami agar kami dapat membantu menghapusnya.</p>
+</div>
+<div class="kartu"><h2>11. Perubahan</h2>
+<p>Kami dapat memperbarui kebijakan ini ketika persyaratan aplikasi atau hukum berubah. Tanggal efektif di atas menunjukkan versi terbaru. Perubahan material akan terlihat di halaman ini.</p>
+</div>
+<div class="kartu"><h2>12. Kontak</h2>
+<p><strong>LockWatcher - Selfie Penyusup</strong><br>Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Selfie Penyusup</footer>
+</section><section class="policy" id="policy-pt-BR" data-lang="pt-BR" lang="pt-BR" dir="ltr" hidden>
+<h1>Política de Privacidade</h1>
+<div class="updated">Para <strong>LockWatcher - Intruder Selfie</strong> (pacote <code>com.intruderselfie.app</code>) · Em vigor a partir de 14 de dezembro de 2026</div>
+<div class="cartão"><h2>1. Quem somos</h2>
+<p>LockWatcher - Intruder Selfie é um aplicativo de segurança para Android que pode capturar evidências após repetidas tentativas de desbloqueio malsucedidas e enviar um e-mail de alerta ao usuário conectado.</p>
+<p>Contato de privacidade: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="cartão"><h2>2. Informações que o aplicativo trata</h2>
+<ul>
+<li>Detalhes da conta do Google: seu endereço de e-mail e informações básicas do perfil usadas para fazer login.</li>
+<li>Permissão do Gmail: permissão para enviar e-mails em seu nome. O aplicativo usa o escopo gmail.send apenas para enviar e-mails de alerta para seu próprio endereço de e-mail conectado. Ele não lê sua caixa de entrada.</li>
+<li>Fotos e vídeos da câmera: imagens e vídeos curtos capturados após tentativas malsucedidas de desbloqueio, de acordo com seu plano e configurações.</li>
+<li>Localização: a localização aproximada ou precisa do dispositivo no momento de um alerta, incluída no e-mail. Você pode negar permissão de localização.</li>
+<li>Informações do dispositivo: modelo do dispositivo, fabricante, versão do Android, carimbos de data/hora e configurações do aplicativo incluídas nos e-mails de alerta.</li>
+<li>Configurações do aplicativo e PIN: preferências como limite de alerta e tema. Um PIN é armazenado apenas como um hash PBKDF2 salgado no dispositivo.</li>
+<li>Metadados de entrega: se um e-mail de alerta ou upload do Drive falhar, o aplicativo manterá os detalhes da entrega com falha e as referências de evidências localmente para que você possa tentar novamente.</li>
+<li>Compras: status de assinatura e compra no aplicativo processado pelo Google Play Faturamento.</li>
+<li>Anúncios e diagnósticos: a Google AdMob e o Google Play Services podem processar identificadores de dispositivos, localização aproximada, interações com anúncios e dados de diagnóstico, conforme descrito nas políticas do Google.</li>
+</ul>
+</div>
+<div class="cartão"><h2>3. Uso limitado da API Gmail</h2>
+<p>LockWatcher o uso e a transferência de informações recebidas das APIs do Google obedecem à <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de dados do usuário dos serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
+<p>A permissão do Gmail é usada apenas para enviar e-mails de alerta de segurança ao usuário conectado, com as evidências capturadas anexadas. O aplicativo não lê mensagens da caixa de entrada, não usa dados do Gmail para publicidade, criação de perfil ou revenda, nem transfere dados do Gmail para terceiros.</p>
+<p>O aplicativo verifica periodicamente se o acesso ao Gmail ainda é válido usando informações do token OAuth. Ele não solicita um escopo adicional do Gmail para essa verificação.</p>
+</div>
+<div class="cartão"><h2>4. Como as informações são usadas</h2>
+<ul>
+<li>Detecte repetidas tentativas de desbloqueio malsucedidas.</li>
+<li>Capture fotos, vídeos e evidências de localização.</li>
+<li>Armazene evidências criptografadas no armazenamento privado do aplicativo. As evidências não aparecem na galeria pública.</li>
+<li>Envie o alerta e as evidências por e-mail para seu próprio endereço do Gmail.</li>
+<li>Tente novamente um e-mail com falha ou upload do Drive somente quando você solicitar.</li>
+<li>Permite visualizar, ajustar, compartilhar, exportar ou excluir evidências no Evidence Locker.</li>
+<li>Faça upload de evidências originais para o Google Drive somente quando o backup do Drive estiver ativado em um plano Pro.</li>
+<li>Processar assinaturas e exibir anúncios para usuários gratuitos.</li>
+</ul>
+</div>
+<div class="cartão"><h2>5. Permissão de administrador do dispositivo</h2>
+<p>O Android relata falhas nas tentativas de desbloqueio para um administrador do dispositivo. LockWatcher solicita acesso de administrador do dispositivo apenas para contar tentativas de desbloqueio malsucedidas e iniciar o fluxo de captura.</p>
+<p>O aplicativo não solicita permissão para bloquear ou limpar o dispositivo. Você pode desativar o administrador do dispositivo a qualquer momento nas configurações do Android. Se você fizer isso, a detecção de falha no desbloqueio será interrompida.</p>
+<p>É necessário um bloqueio de tela seguro. O Android não pode relatar tentativas de desbloqueio malsucedidas sem um PIN, padrão ou senha.</p>
+</div>
+<div class="cartão"><h2>6. Compartilhamento</h2>
+<p>Não vendemos suas informações pessoais. As informações são compartilhadas apenas com os provedores de serviços necessários para operar o aplicativo:</p>
+<ul>
+<li>API Google Gmail para enviar e-mails de alerta da sua conta.</li>
+<li>Google Drive somente quando você ativa o backup do Drive em um plano Pro.</li>
+<li>Google Play Services e AdMob para anúncios, diagnósticos e serviços relacionados.</li>
+<li>Google Play Faturamento para compras e gerenciamento de assinaturas.</li>
+<li>Esses provedores processam dados de acordo com suas próprias políticas de privacidade. As evidências são enviadas apenas para o endereço do Gmail do usuário conectado e, se ativado, para o Google Drive do usuário conectado.</li>
+</ul>
+</div>
+<div class="cartão"><h2>7. Comportamento de armazenamento, retenção e reinicialização</h2>
+<p>As evidências capturadas são criptografadas no seu dispositivo usando uma chave mantida pelo Android Keystore e armazenada no armazenamento privado do aplicativo. Outros aplicativos e a galeria pública não podem lê-lo.</p>
+<p>A evidência original permanece até que você a exclua. Ao ajustar uma foto, o aplicativo salva uma nova cópia e mantém a original. Compartilhe e salve no dispositivo, crie cópias fora do aplicativo conforme sua solicitação.</p>
+<p>A desinstalação do aplicativo exclui suas evidências privadas. As cópias que você exportou, compartilhou ou enviou por e-mail permanecem onde você as salvou ou enviou.</p>
+<p>Os e-mails de alerta permanecem na sua conta do Gmail até que você os exclua. O desenvolvedor não opera um servidor que armazena suas evidências.</p>
+<p>Após a reinicialização, o Android mantém os dados do app bloqueados até o primeiro desbloqueio. LockWatcher publica uma notificação solicitando que você desbloqueie uma vez e a proteção é retomada automaticamente.</p>
+</div>
+<div class="cartão"><h2>8. Segurança</h2>
+<p>As solicitações de rede para serviços do Google usam HTTPS. O aplicativo não armazena sua senha do Google. Os tokens de acesso e atualização do OAuth são gerenciados pela biblioteca OAuth no seu dispositivo.</p>
+<p>As evidências são criptografadas em repouso com AES-GCM e uma chave mestra do Android Keystore. Nenhum método de transmissão ou armazenamento é totalmente seguro.</p>
+</div>
+<div class="cartão"><h2>9. Suas escolhas e exclusão</h2>
+<ul>
+<li>Negue permissões de câmera, localização, microfone ou notificação nas configurações do Android.</li>
+<li>Desative o administrador do dispositivo nas configurações do Android.</li>
+<li>Sair do Google no aplicativo.</li>
+<li>Exclua evidências no Evidence Locker do aplicativo.</li>
+<li>Exporte ou compartilhe uma cópia antes de excluir as evidências se precisar mantê-las.</li>
+<li>Exclua e-mails de alerta da sua conta do Gmail.</li>
+<li>Entre em contato com <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> para perguntas sobre privacidade ou ajuda para exclusão.</li>
+</ul>
+</div>
+<div class="cartão"><h2>10. Crianças</h2>
+<p>O aplicativo não é direcionado a crianças menores de 13 anos. Não coletamos intencionalmente informações pessoais de crianças menores de 13 anos. Se você acredita que uma criança forneceu informações, entre em contato conosco para que possamos ajudar a removê-las.</p>
+</div>
+<div class="cartão"><h2>11. Mudanças</h2>
+<p>Podemos atualizar esta política quando o aplicativo ou os requisitos legais mudarem. A data de vigência na parte superior mostra a versão mais recente. Alterações materiais serão refletidas nesta página.</p>
+</div>
+<div class="cartão"><h2>12. Contato</h2>
+<p><strong>LockWatcher - Selfie do intruso</strong><br>E-mail: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Selfie do intruso</footer>
+</section><section class="policy" id="policy-fil" data-lang="fil" lang="fil" dir="ltr" hidden>
+<h1>Patakaran sa Privacy</h1>
+<div class="updated">Para sa <strong>LockWatcher - Intruder Selfie</strong> (package <code>com.intruderselfie.app</code>) · Epektibo noong Disyembre 14, 2026</div>
+<div class="card"><h2>1. Sino tayo</h2>
+<p>LockWatcher - Ang Intruder Selfie ay isang Android security app na nakakakuha ng ebidensya pagkatapos ng paulit-ulit na nabigong pagtatangka sa pag-unlock at magpadala ng alertong email sa naka-sign in na user.</p>
+<p>Contact sa privacy: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2. Impormasyong pinangangasiwaan ng app</h2>
+<ul>
+<li>Mga detalye ng Google account: ang iyong email address at pangunahing impormasyon ng profile na ginamit upang mag-sign in.</li>
+<li>Pahintulot sa Gmail: pahintulot na magpadala ng email sa ngalan mo. Ginagamit lang ng app ang saklaw ng gmail.send upang magpadala ng mga alertong email sa iyong sariling naka-sign-in na email address. Hindi nito binabasa ang iyong inbox.</li>
+<li>Mga larawan at video sa camera: mga larawan at maiikling video na nakunan pagkatapos ng mga nabigong pagtatangka sa pag-unlock, ayon sa iyong plano at mga setting.</li>
+<li>Lokasyon: ang tinatayang o tumpak na lokasyon ng device sa oras ng alerto, kasama sa email. Maaari mong tanggihan ang pahintulot sa lokasyon.</li>
+<li>Impormasyon ng device: modelo ng device, manufacturer, bersyon ng Android, mga timestamp at mga setting ng app na kasama sa mga alertong email.</li>
+<li>Mga setting ng app at PIN: mga kagustuhan gaya ng alertong threshold at tema. Ang PIN ay naka-store lang bilang salted PBKDF2 hash sa device.</li>
+<li>Metadata ng paghahatid: kung nabigo ang isang alertong email o pag-upload sa Drive, pinapanatili ng app ang mga nabigong detalye sa paghahatid at mga sanggunian ng ebidensya nang lokal upang maaari mong subukang muli.</li>
+<li>Mga Pagbili: status ng subscription at in-app na pagbili na naproseso ng Google Play Billing.</li>
+<li>Mga ad at diagnostic: Maaaring iproseso ng mga serbisyo ng Google AdMob at Google Play ang mga identifier ng device, tinatayang lokasyon, mga pakikipag-ugnayan sa ad at diagnostic data gaya ng inilalarawan sa mga patakaran ng Google.</li>
+</ul>
+</div>
+<div class="card"><h2>3. Limitado ang paggamit ng Gmail API</h2>
+Ang <p>LockWatcher na paggamit at paglilipat ng impormasyong natanggap mula sa mga Google API ay sumusunod sa <a href="https://developers.google.com/terms/api-services-user-data-policy">Patakaran sa Data ng User ng Mga Serbisyo ng Google API</a>, kasama ang mga kinakailangan sa Limitadong Paggamit.</p>
+<p>Ginagamit lang ang pahintulot ng Gmail upang magpadala ng mga email na alerto sa seguridad sa naka-sign in na user, na may nakalakip na nakuhang ebidensya. Ang app ay hindi nagbabasa ng mga mensahe sa inbox, gumagamit ng data ng Gmail para sa pag-advertise, pag-profile o muling pagbebenta, o paglilipat ng data ng Gmail sa sinuman.</p>
+<p>Pana-panahong bini-verify ng app kung valid pa rin ang access sa Gmail gamit ang impormasyon ng token ng OAuth. Hindi ito humihiling ng karagdagang saklaw ng Gmail para sa pagsusuring ito.</p>
+</div>
+<div class="card"><h2>4. Paano ginagamit ang impormasyon</h2>
+<ul>
+<li>Tuklasin ang mga paulit-ulit na nabigong pagtatangka sa pag-unlock.</li>
+<li>Kuhanan ng larawan, video at ebidensya sa lokasyon.</li>
+<li>Mag-imbak ng ebidensyang naka-encrypt sa app-pribadong storage. Hindi lumalabas ang ebidensya sa pampublikong gallery.</li>
+<li>I-email ang alerto at ebidensya sa iyong sariling Gmail address.</li>
+<li>Subukang muli ang isang nabigong email o pag-upload lamang sa Drive kapag hiniling mo ito.</li>
+<li>Hayaan kang tingnan, ayusin, ibahagi, i-export o tanggalin ang ebidensya sa Evidence Locker.</li>
+<li>Mag-upload lang ng orihinal na ebidensya sa Google Drive kapag naka-enable ang backup ng Drive sa isang Pro plan.</li>
+<li>Iproseso ang mga subscription at magpakita ng mga ad sa mga libreng user.</li>
+</ul>
+</div>
+<div class="card"><h2>5. Pahintulot ng administrator ng device</h2>
+<p>Nabigo ang mga ulat ng Android sa mga pagtatangka sa pag-unlock sa isang administrator ng device. Humihiling lang si LockWatcher ng access sa device-admin upang mabilang ang mga nabigong pagtatangka sa pag-unlock at simulan ang daloy ng pagkuha.</p>
+<p>Hindi humihiling ng pahintulot ang app na i-lock o punasan ang device. Maaari mong i-deactivate ang admin ng device anumang oras sa Mga Setting ng Android. Kung gagawin mo, hihinto ang pag-detect ng nabigong pag-unlock.</p>
+<p>Kinakailangan ang isang secure na lock ng screen. Hindi maiuulat ng Android ang mga nabigong pagtatangka sa pag-unlock nang walang PIN, pattern o password.</p>
+</div>
+<div class="card"><h2>6. Pagbabahagi</h2>
+<p>Hindi namin ibinebenta ang iyong personal na impormasyon. Ang impormasyon ay ibinabahagi lamang sa mga service provider na kailangan upang patakbuhin ang app:</p>
+<ul>
+<li>Google Gmail API upang magpadala ng mga alertong email mula sa iyong account.</li>
+<li>Google Drive lang kapag pinagana mo ang backup ng Drive sa isang Pro plan.</li>
+<li>Mga serbisyo ng Google Play at AdMob para sa mga ad, diagnostic at nauugnay na serbisyo.</li>
+<li>Pagsingil sa Google Play para sa mga pagbili at pamamahala ng subscription.</li>
+<li>Ang mga provider na ito ay nagpoproseso ng data sa ilalim ng sarili nilang mga patakaran sa privacy. Ang ebidensiya ay ipinapadala lamang sa Gmail address ng naka-sign-in na user at, kung naka-enable, sa Google Drive ng naka-sign-in na user.</li>
+</ul>
+</div>
+<div class="card"><h2>7. Pag-uugali ng storage, pagpapanatili at pag-reboot</h2>
+<p>Ang mga nakuhang ebidensya ay naka-encrypt sa iyong device gamit ang isang key na hawak ng Android Keystore at nakaimbak sa app-private storage. Hindi ito mabasa ng ibang mga app at ng pampublikong gallery.</p>
+<p>Nananatili ang orihinal na ebidensya hanggang sa tanggalin mo ito. Kapag inayos mo ang isang larawan, nagse-save ang app ng bagong kopya at pinapanatili ang orihinal. Ibahagi at I-save sa device ang gumawa ng mga kopya sa labas ng app sa iyong kahilingan.</p>
+<p>Ang pag-uninstall sa app ay nagtatanggal ng pribadong ebidensya nito. Ang mga kopyang na-export, ibinahagi o na-email mo ay mananatili kung saan mo na-save o ipinadala ang mga ito.</p>
+<p>Nananatili ang mga email ng alerto sa iyong Gmail account hanggang sa tanggalin mo ang mga ito. Ang developer ay hindi nagpapatakbo ng isang server na nag-iimbak ng iyong ebidensya.</p>
+<p>Pagkatapos ng pag-reboot, pinapanatili ng Android na naka-lock ang data ng app hanggang sa unang pag-unlock. Nag-post si LockWatcher ng notification na humihiling sa iyong mag-unlock nang isang beses, pagkatapos ay awtomatikong magpapatuloy ang proteksyon.</p>
+</div>
+<div class="card"><h2>8. Seguridad</h2>
+<p>Ang mga kahilingan sa network sa mga serbisyo ng Google ay gumagamit ng HTTPS. Hindi iniimbak ng app ang iyong password sa Google. Ang OAuth access at mga token sa pag-refresh ay pinamamahalaan ng OAuth library sa iyong device.</p>
+<p>Ang ebidensya ay hindi naka-encrypt gamit ang AES-GCM at isang master key ng Android Keystore. Walang paraan ng paghahatid o pag-iimbak ang ganap na secure.</p>
+</div>
+<div class="card"><h2>9. Ang iyong mga pagpipilian at pagtanggal</h2>
+<ul>
+<li>Tanggihan ang mga pahintulot sa camera, lokasyon, mikropono o notification sa Mga Setting ng Android.</li>
+<li>I-deactivate ang admin ng device sa Mga Setting ng Android.</li>
+<li>Mag-sign out sa Google sa app.</li>
+<li>Tanggalin ang ebidensya sa Evidence Locker ng app.</li>
+<li>Mag-export o magbahagi ng kopya bago magtanggal ng ebidensya kung kailangan mo itong itago.</li>
+<li>Tanggalin ang mga alertong email mula sa iyong Gmail account.</li>
+<li>Makipag-ugnayan sa <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> para sa mga tanong sa privacy o tulong sa pagtanggal.</li>
+</ul>
+</div>
+<div class="card"><h2>10. Mga bata</h2>
+<p>Ang app ay hindi nakadirekta sa mga batang wala pang 13 taong gulang. Hindi namin sinasadyang nangongolekta ng personal na impormasyon mula sa mga batang wala pang 13 taong gulang. Kung naniniwala kang may bata na nagbigay ng impormasyon, makipag-ugnayan sa amin para makatulong kaming alisin ito.</p>
+</div>
+<div class="card"><h2>11. Mga pagbabago</h2>
+<p>Maaari naming i-update ang patakarang ito kapag nagbago ang app o mga legal na kinakailangan. Ang epektibong petsa sa itaas ay nagpapakita ng pinakabagong bersyon. Ang mga pagbabago sa materyal ay makikita sa pahinang ito.</p>
+</div>
+<div class="card"><h2>12. Makipag-ugnayan sa</h2>
+<p><strong>LockWatcher - Intruder Selfie</strong><br>Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Intruder Selfie</footer>
+</section><section class="policy" id="policy-ur" data-lang="ur" lang="ur" dir="rtl" hidden>
+<h1>رازداری کی پالیسی</h1>
+<div class="updated"> برائے <strong>LockWatcher - Intruder Selfie</strong> (package <code>com.intruderselfie.app</code>) · 14 دسمبر 2026 سے مؤثر</div>
+<div class="card"><h2>1۔ ہم کون ہیں</h2>
+<p>LockWatcher - Intruder Selfie ایک Android سیکیورٹی ایپ ہے جو بار بار انلاک کرنے کی ناکام کوششوں کے بعد ثبوت حاصل کر سکتی ہے اور سائن ان کردہ صارف کو ایک الرٹ ای میل بھیج سکتی ہے۔</p>
+<p>پرائیویسی رابطہ: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="card"><h2>2۔ وہ معلومات جو ایپ ہینڈل کرتی ہے</h2>
+<ul>
+<li>Google اکاؤنٹ کی تفصیلات: آپ کا ای میل پتہ اور بنیادی پروفائل معلومات جو سائن ان کرنے کے لیے استعمال ہوتی ہیں۔</li>
+<li>جی میل کی اجازت: آپ کی طرف سے ای میل بھیجنے کی اجازت۔ ایپ gmail.send اسکوپ کو صرف آپ کے اپنے سائن ان کردہ ای میل ایڈریس پر الرٹ ای میل بھیجنے کے لیے استعمال کرتی ہے۔ یہ آپ کا ان باکس نہیں پڑھتا۔</li>
+<li>کیمرہ کی تصاویر اور ویڈیوز: آپ کے منصوبے اور ترتیبات کے مطابق، انلاک کرنے کی ناکام کوششوں کے بعد کیپچر کی گئی تصاویر اور مختصر ویڈیوز۔</li>
+<li>مقام: الرٹ کے وقت آلہ کا تخمینی یا درست مقام، ای میل میں شامل۔ آپ مقام کی اجازت سے انکار کر سکتے ہیں۔</li>
+<li>آلہ کی معلومات: آلے کا ماڈل، مینوفیکچرر، اینڈرائیڈ ورژن، ٹائم سٹیمپ اور ایپ کی ترتیبات الرٹ ای میلز میں شامل ہیں۔</li>
+<li>ایپ کی ترتیبات اور پن: ترجیحات جیسے الرٹ کی حد اور تھیم۔ PIN آلہ پر صرف نمکین PBKDF2 ہیش کے طور پر محفوظ کیا جاتا ہے۔</li>
+<li>ڈیلیوری میٹا ڈیٹا: اگر کوئی الرٹ ای میل یا ڈرائیو اپ لوڈ ناکام ہوجاتا ہے، تو ایپ ناکام ڈیلیوری کی تفصیلات اور ثبوت کے حوالے مقامی طور پر رکھتی ہے تاکہ آپ دوبارہ کوشش کر سکیں۔</li>
+<li>خریداری: سبسکرپشن اور درون ایپ خریداری کی حیثیت Google Play بلنگ کے ذریعے کارروائی کی جاتی ہے۔</li>
+<li>اشتہارات اور تشخیص: Google AdMob اور Google Play سروسز ڈیوائس کے شناخت کنندگان، تخمینی مقام، اشتہار کے تعاملات اور تشخیصی ڈیٹا پر کارروائی کر سکتی ہیں جیسا کہ Google کی پالیسیوں میں بیان کیا گیا ہے۔</li>
+</ul>
+</div>
+<div class="card"><h2>3۔ Gmail API کا محدود استعمال</h2>
+<p>LockWatcher Google APIs سے موصول ہونے والی معلومات کا استعمال اور منتقلی <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API سروسز صارف ڈیٹا پالیسی</a> کی پابندی کرتی ہے، بشمول محدود استعمال کی ضروریات۔</p>
+<p>جی میل کی اجازت صرف سائن ان کردہ صارف کو سیکیورٹی الرٹ ای میلز بھیجنے کے لیے استعمال کی جاتی ہے، جس میں پکڑے گئے ثبوت منسلک ہیں۔ ایپ ان باکس پیغامات کو نہیں پڑھتی، اشتہارات، پروفائلنگ یا دوبارہ فروخت کے لیے Gmail ڈیٹا استعمال نہیں کرتی، یا Gmail ڈیٹا کسی اور کو منتقل نہیں کرتی۔</p>
+<p>ایپ وقتاً فوقتاً تصدیق کرتی ہے کہ آیا Gmail تک رسائی OAuth ٹوکن کی معلومات کا استعمال کرتے ہوئے اب بھی درست ہے۔ یہ اس چیک کے لیے اضافی Gmail دائرہ کار کی درخواست نہیں کرتا ہے۔</p>
+</div>
+<div class="card"><h2>4۔ معلومات کا استعمال کیسے کیا جاتا ہے</h2>
+<ul>
+<li>انلاک کرنے کی بار بار ناکام کوششوں کا پتہ لگائیں۔</li>
+<li>تصویر، ویڈیو اور مقام کا ثبوت حاصل کریں۔</li>
+<li>ایپ پرائیویٹ اسٹوریج میں خفیہ کردہ ثبوت کو اسٹور کریں۔ عوامی گیلری میں ثبوت ظاہر نہیں ہوتے۔</li>
+<li>انتباہ اور ثبوت اپنے جی میل ایڈریس پر ای میل کریں۔</li>
+<li>ایک ناکام ای میل کی دوبارہ کوشش کریں یا ڈرائیو اپ لوڈ صرف اس وقت کریں جب آپ اس کی درخواست کریں۔</li>
+<li>آپ کو ایویڈنس لاکر میں شواہد دیکھنے، ایڈجسٹ کرنے، شیئر کرنے، برآمد کرنے یا حذف کرنے دیں۔</li>
+<li>Google Drive پر اصل ثبوت اپ لوڈ کریں تبھی جب Drive بیک اپ پرو پلان پر فعال ہو۔</li>
+<li>سبسکرپشنز پر کارروائی کریں اور مفت صارفین کو اشتہارات دکھائیں۔</li>
+</ul>
+</div>
+<div class="card"><h2>5۔ ڈیوائس ایڈمنسٹریٹر کی اجازت</h2>
+<p>Android رپورٹس ڈیوائس ایڈمنسٹریٹر کو غیر مقفل کرنے کی کوششوں میں ناکام ہوگئیں۔ LockWatcher صرف انلاک کی ناکام کوششوں کو شمار کرنے اور کیپچر فلو شروع کرنے کے لیے ڈیوائس ایڈمن تک رسائی کی درخواست کرتا ہے۔</p>
+<p>ایپ ڈیوائس کو لاک یا صاف کرنے کی اجازت کی درخواست نہیں کرتی ہے۔ آپ Android ترتیبات میں کسی بھی وقت ڈیوائس ایڈمن کو غیر فعال کر سکتے ہیں۔ اگر آپ ایسا کرتے ہیں تو ناکامی سے غیر مقفل ہونے کا پتہ لگانا رک جاتا ہے۔</p>
+<p>ایک محفوظ اسکرین لاک درکار ہے۔ Android پن، پیٹرن یا پاس ورڈ کے بغیر انلاک کی ناکام کوششوں کی اطلاع نہیں دے سکتا۔</p>
+</div>
+<div class="card"><h2>6۔ اشتراک کرنا</h2>
+<p>ہم آپ کی ذاتی معلومات فروخت نہیں کرتے ہیں۔ معلومات کا اشتراک صرف خدمت فراہم کنندگان کے ساتھ کیا جاتا ہے جو ایپ کو چلانے کے لیے درکار ہے:</p>
+<ul>
+<li>آپ کے اکاؤنٹ سے الرٹ ای میل بھیجنے کے لیے Google Gmail API۔</li>
+<li>Google Drive صرف اس وقت جب آپ پرو پلان پر Drive بیک اپ کو فعال کرتے ہیں۔</li>
+<li>اشتہارات، تشخیص اور متعلقہ خدمات کے لیے Google Play سروسز اور AdMob۔</li>
+<li>خریداریوں اور سبسکرپشن کے انتظام کے لیے Google Play بلنگ۔</li>
+<li>یہ فراہم کنندگان اپنی ذاتی رازداری کی پالیسیوں کے تحت ڈیٹا پر کارروائی کرتے ہیں۔ ثبوت صرف سائن ان کردہ صارف کے Gmail ایڈریس پر بھیجا جاتا ہے اور، اگر فعال ہو تو، سائن ان صارف کی Google Drive پر۔</li>
+</ul>
+</div>
+<div class="card"><h2>7۔ اسٹوریج، برقرار رکھنے اور دوبارہ شروع کرنے کا برتاؤ</h2>
+<p>کیپچر کیے گئے شواہد کو آپ کے آلے پر اینڈرائیڈ کیسٹور کے پاس رکھی ہوئی کلید کا استعمال کرتے ہوئے انکرپٹ کیا جاتا ہے اور ایپ پرائیویٹ اسٹوریج میں اسٹور کیا جاتا ہے۔ دیگر ایپس اور عوامی گیلری اسے نہیں پڑھ سکتے۔</p>
+<p>اصل ثبوت اس وقت تک باقی رہتا ہے جب تک آپ اسے حذف نہ کر دیں۔ جب آپ تصویر کو ایڈجسٹ کرتے ہیں تو ایپ ایک نئی کاپی محفوظ کرتی ہے اور اصل کو رکھتی ہے۔ آپ کی درخواست پر ایپ کے باہر کاپیاں بنائیں ڈیوائس پر شیئر کریں اور محفوظ کریں۔</p>
+<p>ایپ کو ان انسٹال کرنے سے اس کے نجی شواہد حذف ہو جاتے ہیں۔ آپ کی برآمد، اشتراک یا ای میل کردہ کاپیاں وہیں رہتی ہیں جہاں آپ نے انہیں محفوظ کیا یا بھیجا۔</p>
+<p>الرٹ ای میلز آپ کے Gmail اکاؤنٹ میں اس وقت تک رہتی ہیں جب تک آپ انہیں حذف نہ کر دیں۔ ڈویلپر ایسا سرور نہیں چلاتا جو آپ کے شواہد کو محفوظ کرتا ہے۔</p>
+<p>ریبوٹ کے بعد، Android ایپ کے ڈیٹا کو پہلے غیر مقفل ہونے تک مقفل رکھتا ہے۔ LockWatcher ایک اطلاع پوسٹ کرتا ہے جس میں آپ کو ایک بار غیر مقفل کرنے کے لیے کہا جاتا ہے، پھر تحفظ خود بخود دوبارہ شروع ہو جاتا ہے۔</p>
+</div>
+<div class="card"><h2>8۔ سیکیورٹی</h2>
+<p>Google سروسز کے لیے نیٹ ورک کی درخواستیں HTTPS استعمال کرتی ہیں۔ ایپ آپ کا گوگل پاس ورڈ اسٹور نہیں کرتی ہے۔ OAuth رسائی اور ریفریش ٹوکنز کا نظم آپ کے آلے پر OAuth لائبریری کے ذریعے کیا جاتا ہے۔</p>
+<p>AES-GCM اور اینڈرائیڈ کیسٹور ماسٹر کلید کے ساتھ شواہد کو انکرپٹ کیا جاتا ہے۔ ٹرانسمیشن یا اسٹوریج کا کوئی طریقہ مکمل طور پر محفوظ نہیں ہے۔</p>
+</div>
+<div class="card"><h2>9۔ آپ کے انتخاب اور حذف</h2>
+<ul>
+<li>Android کی ترتیبات میں کیمرے، مقام، مائیکروفون یا اطلاع کی اجازتوں سے انکار کریں۔</li>
+<li>Android کی ترتیبات میں ڈیوائس ایڈمن کو غیر فعال کریں۔</li>
+<li>ایپ میں گوگل سے سائن آؤٹ کریں۔</li>
+<li>ایپ کے ایویڈنس لاکر میں موجود شواہد کو حذف کریں۔</li>
+<li>اگر آپ کو ثبوت رکھنے کی ضرورت ہو تو اسے حذف کرنے سے پہلے ایک کاپی برآمد یا شیئر کریں۔</li>
+<li>اپنے Gmail اکاؤنٹ سے الرٹ ای میلز کو حذف کریں۔</li>
+<li>پرائیویسی کے سوالات یا حذف کرنے میں مدد کے لیے <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> سے رابطہ کریں۔</li>
+</ul>
+</div>
+<div class="card"><h2>10۔ بچے</h2>
+<p>ایپ 13 سال سے کم عمر بچوں کے لیے نہیں ہے۔ ہم جان بوجھ کر 13 سال سے کم عمر بچوں سے ذاتی معلومات اکٹھا نہیں کرتے ہیں۔ اگر آپ کو لگتا ہے کہ کسی بچے نے معلومات فراہم کی ہیں تو ہم سے رابطہ کریں تاکہ ہم اسے ہٹانے میں مدد کر سکیں۔</p>
+</div>
+<div class="card"><h2>11۔ تبدیلیاں</h2>
+<p>ایپ یا قانونی تقاضے تبدیل ہونے پر ہم اس پالیسی کو اپ ڈیٹ کر سکتے ہیں۔ سب سے اوپر کی مؤثر تاریخ تازہ ترین ورژن دکھاتی ہے۔ مادی تبدیلیاں اس صفحہ پر ظاہر ہوں گی۔</p>
+</div>
+<div class="card"><h2>12۔ رابطہ کریں</h2>
+<p><strong>LockWatcher - Intruder Selfie</strong><br>Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Intruder Selfie</footer>
+</section><section class="policy" id="policy-vi" data-lang="vi" lang="vi" dir="ltr" hidden>
+<h1>Chính sách quyền riêng tư</h1>
+<div class="updated">Dành cho <strong>LockWatcher - Intruder Selfie</strong> (gói <code>com.intruderselfie.app</code>) · Có hiệu lực từ ngày 14 tháng 12 năm 2026</div>
+<div class="thẻ"><h2>1. Chúng tôi là ai</h2>
+<p>LockWatcher - Intruder Selfie là một ứng dụng bảo mật Android có thể thu thập bằng chứng sau nhiều lần mở khóa không thành công và gửi email cảnh báo đến người dùng đã đăng nhập.</p>
+<p>Liên hệ về quyền riêng tư: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<div class="thẻ"><h2>2. Thông tin ứng dụng xử lý</h2>
+<ul>
+<li>Chi tiết tài khoản Google: địa chỉ email và thông tin hồ sơ cơ bản được sử dụng để đăng nhập.</li>
+<li>Quyền của Gmail: quyền gửi email thay mặt bạn. Ứng dụng chỉ sử dụng phạm vi gmail.send để gửi email cảnh báo đến địa chỉ email đã đăng nhập của chính bạn. Nó không đọc hộp thư đến của bạn.</li>
+<li>Ảnh và video trên máy ảnh: hình ảnh và video ngắn được ghi lại sau những lần mở khóa không thành công, tùy theo kế hoạch và cài đặt của bạn.</li>
+<li>Vị trí: vị trí gần đúng hoặc chính xác của thiết bị tại thời điểm có cảnh báo, được bao gồm trong email. Bạn có thể từ chối quyền truy cập thông tin vị trí.</li>
+<li>Thông tin thiết bị: kiểu thiết bị, nhà sản xuất, phiên bản Android, dấu thời gian và cài đặt ứng dụng có trong email cảnh báo.</li>
+<li>Cài đặt ứng dụng và mã PIN: các tùy chọn như ngưỡng cảnh báo và chủ đề. Mã PIN chỉ được lưu trữ dưới dạng hàm băm PBKDF2 có muối trên thiết bị.</li>
+<li>Siêu dữ liệu gửi: nếu email cảnh báo hoặc tải lên Drive không thành công, ứng dụng sẽ giữ lại chi tiết gửi không thành công và tài liệu tham khảo bằng chứng cục bộ để bạn có thể thử lại.</li>
+<li>Mua hàng: trạng thái đăng ký và mua hàng trong ứng dụng được Google Play Billing xử lý.</li>
+<li>Quảng cáo và chẩn đoán: Dịch vụ Google AdMob và Google Play có thể xử lý số nhận dạng thiết bị, vị trí gần đúng, tương tác quảng cáo và dữ liệu chẩn đoán như được mô tả trong chính sách của Google.</li>
+</ul>
+</div>
+<div class="thẻ"><h2>3. Việc sử dụng API Gmail bị hạn chế</h2>
+<p>LockWatcher việc sử dụng và chuyển thông tin nhận được từ API Google tuân thủ <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu người dùng Dịch vụ API của Google</a>, bao gồm cả các yêu cầu về Chế độ sử dụng có giới hạn.</p>
+<p>Quyền Gmail chỉ được sử dụng để gửi email cảnh báo bảo mật tới người dùng đã đăng nhập kèm theo bằng chứng thu được. Ứng dụng không đọc thư trong hộp thư đến, không sử dụng dữ liệu Gmail để quảng cáo, lập hồ sơ hoặc bán lại hay chuyển dữ liệu Gmail cho bất kỳ ai khác.</p>
+<p>Ứng dụng sẽ xác minh định kỳ xem quyền truy cập Gmail có còn hợp lệ hay không bằng cách sử dụng thông tin mã thông báo OAuth. Nó không yêu cầu phạm vi Gmail bổ sung cho lần kiểm tra này.</p>
+</div>
+<div class="thẻ"><h2>4. Thông tin được sử dụng như thế nào</h2>
+<ul>
+<li>Phát hiện các lần mở khóa không thành công lặp đi lặp lại.</li>
+<li>Chụp ảnh, quay video và làm bằng chứng về vị trí.</li>
+<li>Lưu trữ bằng chứng được mã hóa trong bộ nhớ riêng của ứng dụng. Bằng chứng không xuất hiện trong phòng trưng bày công cộng.</li>
+<li>Gửi cảnh báo và bằng chứng qua email tới địa chỉ Gmail của bạn.</li>
+<li>Hãy thử lại email không thành công hoặc chỉ tải lên Drive khi bạn yêu cầu.</li>
+<li>Cho phép bạn xem, điều chỉnh, chia sẻ, xuất hoặc xóa bằng chứng trong Tủ khóa bằng chứng.</li>
+<li>Chỉ tải bằng chứng gốc lên Google Drive khi tính năng sao lưu Drive được bật trên gói Pro.</li>
+<li>Xử lý đăng ký và hiển thị quảng cáo cho người dùng miễn phí.</li>
+</ul>
+</div>
+<div class="thẻ"><h2>5. Quyền quản trị viên thiết bị</h2>
+<p>Android báo cáo các lần mở khóa không thành công cho quản trị viên thiết bị. LockWatcher chỉ yêu cầu quyền truy cập của quản trị viên thiết bị để đếm số lần mở khóa không thành công và bắt đầu quy trình chụp.</p>
+<p>Ứng dụng không yêu cầu quyền khóa hoặc xóa thiết bị. Bạn có thể tắt quản trị viên thiết bị bất kỳ lúc nào trong Cài đặt Android. Nếu bạn làm vậy, tính năng phát hiện mở khóa không thành công sẽ dừng lại.</p>
+<p>Cần có khóa màn hình an toàn. Android không thể báo cáo các lần mở khóa không thành công nếu không có mã PIN, hình mở khóa hoặc mật khẩu.</p>
+</div>
+<div class="thẻ"><h2>6. Chia sẻ</h2>
+<p>Chúng tôi không bán thông tin cá nhân của bạn. Thông tin chỉ được chia sẻ với các nhà cung cấp dịch vụ cần thiết để vận hành ứng dụng:</p>
+<ul>
+<li>API Gmail của Google để gửi email thông báo từ tài khoản của bạn.</li>
+<li>Chỉ Google Drive khi bạn bật tính năng sao lưu Drive trên gói Pro.</li>
+<li>Dịch vụ Google Play và AdMob dành cho quảng cáo, chẩn đoán và các dịch vụ liên quan.</li>
+<li>Google Play Billing dành cho việc mua hàng và quản lý đăng ký.</li>
+<li>Các nhà cung cấp này xử lý dữ liệu theo chính sách bảo mật của riêng họ. Bằng chứng chỉ được gửi đến địa chỉ Gmail của người dùng đã đăng nhập và nếu được bật, Google Drive của người dùng đã đăng nhập.</li>
+</ul>
+</div>
+<div class="thẻ"><h2>7. Hành vi lưu trữ, lưu giữ và khởi động lại</h2>
+<p>Bằng chứng thu được sẽ được mã hóa trên thiết bị của bạn bằng khóa do Android Keystore nắm giữ và được lưu trữ trong bộ nhớ riêng của ứng dụng. Các ứng dụng khác và thư viện công cộng không thể đọc được.</p>
+<p>Bằng chứng ban đầu vẫn còn cho đến khi bạn xóa nó. Khi bạn điều chỉnh ảnh, ứng dụng sẽ lưu một bản sao mới và giữ lại bản gốc. Chia sẻ và Lưu vào thiết bị tạo bản sao bên ngoài ứng dụng theo yêu cầu của bạn.</p>
+<p>Việc gỡ cài đặt ứng dụng sẽ xóa bằng chứng riêng tư của ứng dụng đó. Các bản sao bạn đã xuất, chia sẻ hoặc gửi qua email vẫn giữ nguyên ở nơi bạn đã lưu hoặc gửi.</p>
+<p>Email cảnh báo vẫn còn trong tài khoản Gmail của bạn cho đến khi bạn xóa chúng. Nhà phát triển không vận hành máy chủ lưu trữ bằng chứng của bạn.</p>
+<p>Sau khi khởi động lại, Android sẽ khóa dữ liệu ứng dụng cho đến lần mở khóa đầu tiên. LockWatcher đăng thông báo yêu cầu bạn mở khóa một lần, sau đó quá trình bảo vệ sẽ tự động tiếp tục.</p>
+</div>
+<div class="thẻ"><h2>8. Bảo mật</h2>
+<p>Yêu cầu mạng tới các dịch vụ của Google sử dụng HTTPS. Ứng dụng không lưu trữ mật khẩu Google của bạn. Mã thông báo làm mới và truy cập OAuth được quản lý bởi thư viện OAuth trên thiết bị của bạn.</p>
+<p>Bằng chứng được mã hóa ở phần lưu trữ bằng AES-GCM và khóa chính Android Keystore. Không có phương thức truyền hoặc lưu trữ nào là an toàn tuyệt đối.</p>
+</div>
+<div class="thẻ"><h2>9. Lựa chọn và xóa của bạn</h2>
+<ul>
+<li>Từ chối quyền truy cập vào máy ảnh, vị trí, micrô hoặc thông báo trong Cài đặt Android.</li>
+<li>Vô hiệu hóa quản trị viên thiết bị trong Cài đặt Android.</li>
+<li>Đăng xuất khỏi Google trong ứng dụng.</li>
+<li>Xóa bằng chứng trong Tủ khóa bằng chứng của ứng dụng.</li>
+<li>Xuất hoặc chia sẻ bản sao trước khi xóa bằng chứng nếu bạn cần giữ lại.</li>
+<li>Xóa email cảnh báo khỏi tài khoản Gmail của bạn.</li>
+<li>Liên hệ <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a> nếu có câu hỏi về quyền riêng tư hoặc trợ giúp xóa.</li>
+</ul>
+</div>
+<div class="thẻ"><h2>10. Trẻ em</h2>
+<p>Ứng dụng này không hướng tới trẻ em dưới 13 tuổi. Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi. Nếu bạn cho rằng một đứa trẻ đã cung cấp thông tin, hãy liên hệ với chúng tôi để chúng tôi có thể giúp xóa thông tin đó.</p>
+</div>
+<div class="thẻ"><h2>11. Thay đổi</h2>
+<p>Chúng tôi có thể cập nhật chính sách này khi ứng dụng hoặc các yêu cầu pháp lý thay đổi. Ngày có hiệu lực ở trên cùng hiển thị phiên bản mới nhất. Những thay đổi quan trọng sẽ được phản ánh trên trang này.</p>
+</div>
+<div class="thẻ"><h2>12. Liên hệ</h2>
+<p><strong>LockWatcher - Ảnh tự sướng của kẻ xâm nhập</strong><br>Email: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+</div>
+<footer>© 2026 LockWatcher - Intruder Selfie</footer>
+</section>
+</div>
+<script>
+(function () {
+  const tabs = Array.from(document.querySelectorAll('.tab'));
+  const sections = Array.from(document.querySelectorAll('.policy'));
+  const rtl = new Set(['ar', 'ur']);
+  function setLang(code, updateHash) {
+    const section = document.getElementById('policy-' + code) || document.getElementById('policy-en');
+    if (!section) return;
+    const selected = section.dataset.lang;
+    sections.forEach(s => s.hidden = s !== section);
+    tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.lang === selected)));
+    document.documentElement.lang = selected;
+    document.documentElement.dir = rtl.has(selected) ? 'rtl' : 'ltr';
+    if (updateHash) history.replaceState(null, '', '#' + selected);
+    try { localStorage.setItem('lockwatcher-policy-lang', selected); } catch (e) {}
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => setLang(tab.dataset.lang, true));
+    tab.addEventListener('keydown', (event) => {
+      if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+      event.preventDefault();
+      const next = tabs[(index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length];
+      next.focus(); setLang(next.dataset.lang, true);
+    });
+  });
+  const hash = location.hash.replace('#', '');
+  let saved = ''; try { saved = localStorage.getItem('lockwatcher-policy-lang') || ''; } catch (e) {}
+  const initial = tabs.some(t => t.dataset.lang === hash) ? hash : (tabs.some(t => t.dataset.lang === saved) ? saved : 'en');
+  setLang(initial, false);
+})();
+</script>
 </body>
 </html>
