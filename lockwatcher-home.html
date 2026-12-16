@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LockWatcher - Intruder Selfie</title>
+  <meta name="description" content="LockWatcher helps you capture evidence after repeated failed unlock attempts.">
+  <style>
+    :root { --bg:#eef8f2; --card:#fff; --text:#17332a; --muted:#557267; --accent:#d85f2d; --line:#dcebe4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--text); background:linear-gradient(140deg,#e1f3e8,#f8fbf7 55%,#fff2e7); line-height:1.65; }
+    main { max-width:880px; margin:0 auto; padding:38px 20px 64px; }
+    .hero { background:linear-gradient(135deg,#d85f2d,#ba461d); color:#fff; border-radius:24px; padding:34px 28px; }
+    h1 { margin:0; font-size:clamp(34px,7vw,52px); line-height:1.05; }
+    .sub { margin-top:12px; font-size:18px; opacity:.96; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin-top:18px; }
+    h2 { margin:0 0 10px; font-size:22px; }
+    a { color:#9d3c17; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+    .btn { display:inline-block; padding:12px 18px; border-radius:12px; background:#fff; color:#9d3c17; text-decoration:none; font-weight:700; }
+    .secondary { background:rgba(255,255,255,.16); color:#fff; border:1px solid rgba(255,255,255,.55); }
+    .muted { color:var(--muted); }
+    ul { padding-left:20px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <h1>LockWatcher</h1>
+    <div class="sub">Intruder Selfie — a private pocket guard for your phone</div>
+    <div class="actions">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.intruderselfie.app">Open on Google Play</a>
+      <a class="btn secondary" href="lockwatcher/lockwatcher.html">Privacy Policy</a>
+      <a class="btn secondary" href="lockwatcher-delete-data.html">Delete My Data</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Private evidence, optional cloud delivery</h2>
+    <p>LockWatcher can run fully in local mode without a Google account. Captured evidence is encrypted on your phone. If you connect Google, you can optionally send alert emails through Gmail and back up originals to Google Drive.</p>
+    <p>Gmail alerts and Drive backup are separate permissions. Enabling one does not enable the other. You can disconnect at any time from Settings.</p>
+  </div>
+
+  <div class="card">
+    <h2>What it does</h2>
+    <ul>
+      <li>Counts failed unlock attempts using Android device-admin access.</li>
+      <li>Captures photo and optional video evidence after your chosen threshold.</li>
+      <li>Optionally takes one front photo after a successful unlock that follows failed attempts.</li>
+      <li>Stores evidence in an encrypted Evidence Locker with a Recycle Bin.</li>
+      <li>Optionally sends alerts to your Gmail address and extra recipients (Pro).</li>
+      <li>Optionally backs up original evidence to your Google Drive (Pro).</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Privacy and data controls</h2>
+    <p>Read the <a href="lockwatcher/lockwatcher.html">LockWatcher Privacy Policy</a> and the <a href="lockwatcher-delete-data.html">data deletion instructions</a>.</p>
+    <p class="muted">Contact: <a href="mailto:jahidjahid18@gmail.com">jahidjahid18@gmail.com</a></p>
+  </div>
+</main>
+</body>
+</html>
