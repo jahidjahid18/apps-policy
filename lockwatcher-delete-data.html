@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LockWatcher — Delete Your Data</title>
+  <style>
+    :root { --bg:#f4faf7; --card:#fff; --text:#17332a; --muted:#557267; --accent:#df6b34; --line:#dcebe4; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:linear-gradient(140deg,#e5f4ec,#f8fbf7 45%,#fff3e9); color:var(--text); line-height:1.65; }
+    main { max-width:860px; margin:0 auto; padding:32px 20px 56px; }
+    .hero { background:linear-gradient(135deg,#df6b34,#c94e21); color:#fff; border-radius:22px; padding:30px 26px; }
+    h1 { margin:0; font-size:clamp(30px,6vw,42px); line-height:1.1; }
+    .sub { margin-top:10px; opacity:.95; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin-top:18px; }
+    h2 { margin:0 0 10px; font-size:22px; }
+    p, li { color:var(--text); }
+    a { color:#a5421c; }
+    .muted { color:var(--muted); }
+    code { background:#f1f6f3; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <h1>Delete your LockWatcher data</h1>
+    <div class="sub">LockWatcher - Intruder Selfie · com.intruderselfie.app</div>
+  </div>
+
+  <div class="card">
+    <h2>LockWatcher does not create a developer account</h2>
+    <p>LockWatcher can be used entirely in local mode. The developer does not operate an account server or a server that stores captured evidence. There is therefore no LockWatcher account to delete.</p>
+    <p>Data used by the app is stored on your device or, only when you choose it, in your Google Gmail or Google Drive account.</p>
+  </div>
+
+  <div class="card">
+    <h2>Delete local evidence and app data</h2>
+    <ol>
+      <li>Open LockWatcher.</li>
+      <li>Open <strong>Evidence locker</strong> and delete the items you want removed.</li>
+      <li>Open the <strong>Recycle Bin</strong> and empty it if you want permanent deletion immediately. Items in the Recycle Bin are set to be purged after 24 hours.</li>
+      <li>Uninstalling LockWatcher removes the local encrypted evidence, settings and encryption keys from the device.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Disconnect Google and delete Google copies</h2>
+    <ol>
+      <li>In LockWatcher, open <strong>Settings → Alert emails</strong>.</li>
+      <li>Tap <strong>Sign out</strong>. This removes the app's Google OAuth tokens, turns off Drive backup and leaves the app in local mode.</li>
+      <li>Delete alert emails you want removed directly in Gmail.</li>
+      <li>Delete Drive backups you want removed directly in Google Drive.</li>
+      <li>To revoke the app's Google access, open <a href="https://myaccount.google.com/permissions" rel="noopener">Google Account → Third-party apps &amp; services</a> and remove LockWatcher.</li>
+    </ol>
+    <p class="muted">Google, Gmail and Google Drive retain data under Google's own terms and retention controls. The developer does not receive copies of alert emails or Drive backups.</p>
+  </div>
+
+  <div class="card">
+    <h2>Request deletion or ask a privacy question</h2>
+    <p>If you cannot use the in-app steps, contact the developer:</p>
+    <ul>
+      <li>Email: <a href="mailto:jahidjahid18@gmail.com?subject=LockWatcher%20privacy%20deletion%20request">jahidjahid18@gmail.com</a></li>
+      <li>Or use <strong>Settings → Contact developer</strong> in the app.</li>
+    </ul>
+    <p>Include the Google account email if your request concerns Gmail/Drive copies, and describe which data you want deleted. The developer has no evidence server, but will help identify the local and Google-side steps and respond to the request.</p>
+  </div>
+
+  <div class="card">
+    <h2>Data types and retention</h2>
+    <ul>
+      <li><strong>Photos, videos, video audio, location and diagnostic data</strong> may be captured or processed only as described in the privacy policy.</li>
+      <li><strong>Local evidence</strong> remains until you delete it or uninstall the app. Recycle Bin items expire after 24 hours.</li>
+      <li><strong>Gmail alert emails and Drive backups</strong> remain under your Gmail/Drive controls until you delete them.</li>
+      <li><strong>Google Play purchase records</strong> are managed by Google Play and are not deleted by LockWatcher.</li>
+    </ul>
+  </div>
+
+  <p class="muted">Effective 16 December 2026 · <a href="lockwatcher/lockwatcher.html">LockWatcher privacy policy</a></p>
+</main>
+</body>
+</html>
